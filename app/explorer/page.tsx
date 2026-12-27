@@ -1,5 +1,5 @@
 import Link from "next/link";
-import styles from "../destination.module.css";
+import styles from "../css/destination.module.css";
 
 export default function ExplorerPage() {
   return (
