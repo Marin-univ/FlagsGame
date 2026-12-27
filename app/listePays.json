@@ -5506,5 +5506,22 @@
       212,
       308
     ]
+  },
+  {
+    "id": 383,
+    "compteur": 196,
+    "nom_pays": "Kosovo",
+    "url_drapeau": "https://flagcdn.com/xk.svg",
+    "capitale": "Pristina",
+    "date_creation": {
+      "annee": 2008,
+      "repere": "déclaration d’indépendance"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "XKX",
+    "explication_drapeau": "Le drapeau montre en or la forme du Kosovo sur fond bleu, avec six étoiles blanches. Le bleu et les étoiles évoquent un rapprochement avec l’Europe ; les étoiles sont couramment associées à six communautés du pays.",
+    "certitude_symbolique": "interprétation courante",
+    "source_drapeau": "https://en.wikipedia.org/wiki/Flag_of_Kosovo",
+    "drapeaux_similaires": [70, 196, 132, 583]
   }
 ]

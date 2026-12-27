@@ -1,4 +1,5 @@
 import styles from "../css/destination.module.css";
+import Globe from "../components/globe";
 
 export default function detailsPays({ pays, resultat }: { pays: any; resultat: string }) {
   return (
@@ -6,15 +7,24 @@ export default function detailsPays({ pays, resultat }: { pays: any; resultat: s
     <section className={styles.countryInfo} aria-live="polite">
           <div className={styles.answerHeader}>
             <div>
-              <span className={styles.answerEyebrow}>RÉPONSE</span>
-              <h2 style={{ fontStyle: "italic", color: resultat === "correct" ? "#2e7d32" : "#ee6c63" }}>
-                {resultat === "correct" ? "Bien joué !" : "La bonne réponse"}
-              </h2>
+              {resultat !== "" && (
+                <>
+                  <span className={styles.answerEyebrow}>RÉPONSE</span>
+                  <h2 style={{ fontStyle: "italic", color: resultat === "correct" ? "#2e7d32" : "#ee6c63" }}>
+                    {resultat === "correct" ? "Bien joué !" : "La bonne réponse"}
+                  </h2>
+                </>
+              )}
               <h3>{pays.nom_pays}</h3>
             </div>
-            <span className={styles.answerBadge} style={{ fontStyle: "italic", color: resultat === "correct" ? "#2e7d32" : "#ee6c63", background: resultat === "correct" ? "#e8f7ee" : "#fbe9e7" }}>
-              {resultat === "correct" ? "Bonne réponse" : "À retenir"}
-            </span>
+            {resultat !== "" && (
+              <>
+                <span className={styles.answerBadge} style={{ fontStyle: "italic", color: resultat === "correct" ? "#2e7d32" : "#ee6c63", background: resultat === "correct" ? "#e8f7ee" : "#fbe9e7" }}>
+                  {resultat === "correct" ? "Bonne réponse" : "À retenir"}
+                </span>
+              </>
+            )}
+            
           </div>
 
           <div className={styles.flagExplanation}>
@@ -66,6 +76,14 @@ export default function detailsPays({ pays, resultat }: { pays: any; resultat: s
             </a>
           </div>
         </section>
+        
+        {resultat !== "" && (
+          <>
+            <section className={styles.flagImage}>
+                <Globe key={pays.id} id={pays.id} />
+            </section>
+          </>
+        )}
     </>
     );
 }
