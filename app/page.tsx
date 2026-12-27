@@ -11,11 +11,14 @@ export default function Home() {
           Découvre les drapeaux du monde, un pays à la fois.
         </p>
         <nav className={styles.actions} aria-label="Choisir un mode">
+          <Link className={styles.primary} href="/endless">
+            Mode infini <span aria-hidden="true">→</span>
+          </Link>
           <Link className={styles.primary} href="/quiz">
-            Jouer au quiz <span aria-hidden="true">→</span>
+            Mode quizz <span aria-hidden="true">→</span>
           </Link>
           <Link className={styles.secondary} href="/explorer">
-            Explorer les drapeaux <span aria-hidden="true">→</span>
+            Mode exploration <span aria-hidden="true">→</span>
           </Link>
         </nav>
       </main>
