@@ -86,6 +86,7 @@ export default function QuizPage() {
                   if (option.id === pays.id) {
                     setRecherche(option.nom_pays);
                     setResultat("correct");
+                    setAfficherReponse(true);
                   } else {
                     setRecherche("");
                     setResultat("incorrect");
@@ -101,6 +102,28 @@ export default function QuizPage() {
           <p className={searchStyles.noMatches}>Aucun pays correspondant</p>
         )}
       </div>
+      {afficherReponse === true && (
+        <section className={styles.countryInfo} aria-live="polite">
+          <h2>{resultat === "correct" ? "Bien joué ! " : "Dommage ! "}</h2>
+          <h2>{pays.nom_pays} : </h2>
+          <dl>
+            <div>
+              <dt>Capitale</dt>
+              <dd>{pays.capitale}</dd>
+            </div>
+            <div>
+              <dt>Création</dt>
+              <dd>
+                {pays.date_creation.annee} ({pays.date_creation.repere})
+              </dd>
+            </div>
+            <div>
+              <dt>Monnaie</dt>
+              <dd>{pays.monnaie}</dd>
+            </div>
+          </dl>
+        </section>
+      )}
       {resultat === "incorrect" && (
         <>
           <p className={searchStyles.incorrect} role="status">
@@ -123,31 +146,15 @@ export default function QuizPage() {
               setPays(choisirPaysAleatoire(pays.id));
               setRecherche("");
               setResultat(null);
+              setAfficherReponse(false);
             }}
           >
             Passer <span aria-hidden="true">→</span>
           </button>
         </>
       )}
-      {resultat === "correct" || afficherReponse === true && (
-        <section className={styles.countryInfo} aria-live="polite">
-          <h2>{pays.nom_pays}</h2>
-          <dl>
-            <div>
-              <dt>Capitale</dt>
-              <dd>{pays.capitale}</dd>
-            </div>
-            <div>
-              <dt>Création</dt>
-              <dd>
-                {pays.date_creation.annee} ({pays.date_creation.repere})
-              </dd>
-            </div>
-            <div>
-              <dt>Monnaie</dt>
-              <dd>{pays.monnaie}</dd>
-            </div>
-          </dl>
+      {resultat === "correct" && (
+        <>
           <button
             className={styles.next}
             type="button"
@@ -155,11 +162,12 @@ export default function QuizPage() {
               setPays(choisirPaysAleatoire(pays.id));
               setRecherche("");
               setResultat(null);
+              setAfficherReponse(false);
             }}
           >
             Suivant <span aria-hidden="true">→</span>
           </button>
-        </section>
+        </>
       )}
       <Link className={styles.back} href="/">
         <span aria-hidden="true">←</span> Retour à l’accueil
