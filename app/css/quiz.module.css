@@ -1,0 +1,46 @@
+.grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: min(100%, 520px);
+  margin-top: 24px;
+}
+
+.choix {
+  min-height: 56px;
+  padding: 10px 14px;
+  border: 1px solid #dce3dd;
+  border-radius: 6px;
+  background: #fff;
+  color: #26352b;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.choix:not(:disabled):hover {
+  background: #f4f7f4;
+}
+
+.choix:disabled {
+  cursor: default;
+}
+
+.correct {
+  border-color: #39775b;
+  background: #39775b;
+  color: #fff;
+}
+
+.faux {
+  border-color: #b3403a;
+  background: #b3403a;
+  color: #fff;
+}
+
+@media (max-width: 400px) {
+  .grille {
+    grid-template-columns: 1fr;
+  }
+}
