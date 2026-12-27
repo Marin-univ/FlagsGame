@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const repo = "Portfolio_Marin_Chesneau";
+const repo = "FlagsFame";
 
 const nextConfig: NextConfig = {
   output: "export",
