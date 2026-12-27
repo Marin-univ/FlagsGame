@@ -120,3 +120,239 @@
   .page h1 { font-size: 36px; }
   .countryInfo dl { grid-template-columns: 1fr; }
 }
+
+.countryInfo {
+  width: 100%;
+  max-width: 760px;
+  margin: 35px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+  text-align: left;
+  box-sizing: border-box;
+}
+
+/* En-tête */
+
+.answerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.answerEyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: #777f8d;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.answerHeader h2 {
+  margin: 0 0 5px;
+  font-size: 1.4rem;
+}
+
+.answerHeader h3 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.answerBadge {
+  padding: 8px 13px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Informations générales */
+
+.countryDetails {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.detailCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  padding: 17px;
+  background: #f7f8fa;
+  border: 1px solid #eceef2;
+  border-radius: 13px;
+}
+
+.detailIcon {
+  font-size: 1.3rem;
+  margin-bottom: 3px;
+}
+
+.detailLabel {
+  color: #777f8d;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.detailCard strong {
+  color: #202735;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.detailCard small {
+  color: #777f8d;
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+/* Explication du drapeau */
+
+.flagExplanation {
+  padding: 22px;
+  background: #f4f7ff;
+  border: 1px solid #e1e8fa;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.explanationHeading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 17px;
+}
+
+.explanationIcon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  background: #e3eaff;
+  border-radius: 12px;
+  font-size: 1.35rem;
+}
+
+.explanationHeading h3 {
+  margin: 4px 0 0;
+  color: #202735;
+  font-size: 1.2rem;
+}
+
+.explanationText {
+  margin: 0;
+  color: #3e4859;
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+/* Certitude symbolique */
+
+.certainty {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #dce4f5;
+}
+
+.certainty span {
+  color: #777f8d;
+  font-size: 0.82rem;
+}
+
+.certainty strong {
+  padding: 6px 11px;
+  background: #e3eaff;
+  color: #3455a0;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+/* Source */
+
+.source {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 5px 0 0 14px;
+  border-left: 3px solid #d8dee8;
+}
+
+.source a {
+  width: fit-content;
+  color: #345db5;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.source a:hover {
+  text-decoration: underline;
+}
+
+/* Version mobile */
+
+@media (max-width: 600px) {
+  .countryInfo {
+    padding: 19px;
+    margin: 25px auto;
+    border-radius: 15px;
+  }
+
+  .answerHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .answerHeader h3 {
+    font-size: 1.5rem;
+  }
+
+  .countryDetails {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .detailCard {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    column-gap: 10px;
+    padding: 12px;
+  }
+
+  .detailIcon {
+    grid-row: span 2;
+    margin: 0;
+  }
+
+  .detailCard small {
+    grid-column: 2;
+  }
+
+  .flagExplanation {
+    padding: 17px;
+  }
+
+  .explanationText {
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+}

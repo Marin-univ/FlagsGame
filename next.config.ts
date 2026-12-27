@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   basePath: `/${repo}`,
+  env: { NEXT_PUBLIC_BASE_PATH: `/${repo}` },
   assetPrefix: `/${repo}/`,
 };
 

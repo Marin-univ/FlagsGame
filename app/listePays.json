@@ -10,7 +10,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AFN",
-    "cle_geojson": "AFG"
+    "cle_geojson": "AFG",
+    "explication_drapeau": "Le drapeau a connu plusieurs versions selon les régimes. Pour le tricolore noir-rouge-vert historique, le noir renvoie au passé, le rouge à la lutte pour l’indépendance et le vert à l’espoir/prospérité. L’emblème central de la version républicaine associait notamment une mosquée, la foi et l’État. Ces explications ne décrivent pas nécessairement le drapeau actuellement utilisé par les autorités de facto.",
+    "certitude_symbolique": "historique / interprétation établie",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Afghanistan"
   },
   {
     "id": 8,
@@ -23,7 +26,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ALL",
-    "cle_geojson": "ALB"
+    "cle_geojson": "ALB",
+    "explication_drapeau": "L’aigle noir à deux têtes reprend l’emblème de Skanderbeg et symbolise l’identité et l’héritage albanais. Le rouge est généralement associé au courage et au sang versé pour la liberté.",
+    "certitude_symbolique": "interprétation historique largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Albanie"
   },
   {
     "id": 12,
@@ -36,7 +42,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "DZD",
-    "cle_geojson": "DZA"
+    "cle_geojson": "DZA",
+    "explication_drapeau": "Le vert est associé à l’islam et le blanc à la paix et à la pureté. Le croissant et l’étoile rouges sont des symboles de l’islam; le rouge est aussi associé au sacrifice des combattants de l’indépendance.",
+    "certitude_symbolique": "interprétation largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Alg%C3%A9rie"
   },
   {
     "id": 20,
@@ -49,7 +58,10 @@
       "repere": "paréage"
     },
     "monnaie": "EUR",
-    "cle_geojson": "AND"
+    "cle_geojson": "AND",
+    "explication_drapeau": "Le bleu et le rouge rappellent les couleurs historiques françaises, tandis que le jaune et le rouge rappellent celles de l’Espagne et de la Catalogne. Les armoiries réunissent les emblèmes des quatre maisons ou autorités historiques liées à la souveraineté d’Andorre.",
+    "certitude_symbolique": "historique / largement établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Andorre"
   },
   {
     "id": 24,
@@ -62,7 +74,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AOA",
-    "cle_geojson": "AGO"
+    "cle_geojson": "AGO",
+    "explication_drapeau": "Le rouge représente les sacrifices du peuple et le sang versé pour l’indépendance; le noir représente l’Afrique. L’engrenage évoque les travailleurs et l’industrie, la machette l’agriculture et la lutte, et l’étoile la solidarité et le progrès.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Angola"
   },
   {
     "id": 28,
@@ -75,7 +90,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "ATG"
+    "cle_geojson": "ATG",
+    "explication_drapeau": "Le soleil levant symbolise une nouvelle ère; le rouge l’énergie du peuple; le noir l’héritage africain; le bleu l’espoir et la mer; le blanc le sable. Le V évoque la victoire.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Antigua-et-Barbuda"
   },
   {
     "id": 31,
@@ -88,7 +106,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AZN",
-    "cle_geojson": "AZE"
+    "cle_geojson": "AZE",
+    "explication_drapeau": "Le bleu renvoie à l’héritage turcique, le rouge à la modernisation et au progrès, et le vert à l’islam. Le croissant et l’étoile à huit branches sont des symboles historiques et culturels; l’interprétation précise des huit branches varie.",
+    "certitude_symbolique": "officiel pour les couleurs; détail du symbole variable",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Azerba%C3%AFdjan"
   },
   {
     "id": 32,
@@ -101,7 +122,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ARS",
-    "cle_geojson": "ARG"
+    "cle_geojson": "ARG",
+    "explication_drapeau": "Le bleu ciel et le blanc sont traditionnellement associés au ciel et aux nuages, et à la cocarde portée lors de la révolution de Mai. Le Soleil de Mai évoque le soleil apparu lors des événements de 1810 et l’émancipation.",
+    "certitude_symbolique": "interprétation historique largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Argentine"
   },
   {
     "id": 36,
@@ -114,7 +138,10 @@
       "repere": "fédération"
     },
     "monnaie": "AUD",
-    "cle_geojson": "AUS"
+    "cle_geojson": "AUS",
+    "explication_drapeau": "L’Union Jack rappelle les liens historiques avec le Royaume-Uni. L’étoile du Commonwealth représente les six États et les territoires; la Croix du Sud représente la constellation visible dans l’hémisphère Sud.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Australie"
   },
   {
     "id": 40,
@@ -127,7 +154,10 @@
       "repere": "traité d’État"
     },
     "monnaie": "EUR",
-    "cle_geojson": "AUT"
+    "cle_geojson": "AUT",
+    "explication_drapeau": "Le rouge et le blanc sont les couleurs historiques de l’Autriche. La légende raconte que le duc Léopold V aurait vu sa tunique blanche ensanglantée, à l’exception de la partie couverte par sa ceinture; cette histoire est une légende d’origine, pas une certitude historique.",
+    "certitude_symbolique": "couleurs historiques; légende pour l’origine",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Autriche"
   },
   {
     "id": 44,
@@ -140,7 +170,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BSD",
-    "cle_geojson": "BHS"
+    "cle_geojson": "BHS",
+    "explication_drapeau": "L’aigue-marine évoque la mer, l’or le soleil et les plages, et le triangle noir la force et la détermination du peuple bahaméen.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bahamas"
   },
   {
     "id": 48,
@@ -153,7 +186,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BHD",
-    "cle_geojson": "BHR"
+    "cle_geojson": "BHR",
+    "explication_drapeau": "Le blanc est associé à la paix et le rouge à la tradition historique des drapeaux du Golfe. Les cinq pointes distinguent le drapeau bahreïnien et sont généralement reliées aux cinq piliers de l’islam.",
+    "certitude_symbolique": "interprétation officielle / largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bahre%C3%AFn"
   },
   {
     "id": 50,
@@ -166,7 +202,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BDT",
-    "cle_geojson": "BGD"
+    "cle_geojson": "BGD",
+    "explication_drapeau": "Le vert représente la végétation et la vitalité du pays; le disque rouge évoque le soleil levant et le sang versé pendant la guerre de libération. Le disque est légèrement décalé vers la hampe pour paraître centré lorsqu’il flotte.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bangladesh"
   },
   {
     "id": 51,
@@ -179,7 +218,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AMD",
-    "cle_geojson": "ARM"
+    "cle_geojson": "ARM",
+    "explication_drapeau": "Le rouge est associé aux hauts plateaux arméniens, à la lutte pour la survie et à la liberté; le bleu au ciel; l’orange au courage et au travail du peuple. Les formulations exactes varient selon les sources institutionnelles.",
+    "certitude_symbolique": "officiel / formulations variables",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Arm%C3%A9nie"
   },
   {
     "id": 52,
@@ -192,7 +234,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BBD",
-    "cle_geojson": "BRB"
+    "cle_geojson": "BRB",
+    "explication_drapeau": "Le bleu représente la mer et le ciel, l’or le sable des plages. Le trident brisé symbolise la rupture avec le passé colonial et l’indépendance.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Barbade"
   },
   {
     "id": 56,
@@ -205,7 +250,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "BEL"
+    "cle_geojson": "BEL",
+    "explication_drapeau": "Le noir, le jaune et le rouge proviennent des couleurs historiques du duché de Brabant et de la révolution belge de 1830. Le drapeau reprend les couleurs des armoiries brabançonnes.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Belgique"
   },
   {
     "id": 64,
@@ -218,7 +266,10 @@
       "repere": "instauration de la monarchie"
     },
     "monnaie": "BTN",
-    "cle_geojson": "BTN"
+    "cle_geojson": "BTN",
+    "explication_drapeau": "Le jaune représente l’autorité séculière du roi et le pouvoir civil; l’orange la tradition bouddhiste. Le dragon blanc, Druk, est le « dragon-tonnerre » du Bhoutan; ses bijoux symbolisent la richesse et la sécurité du pays.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bhoutan"
   },
   {
     "id": 68,
@@ -231,7 +282,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BOB",
-    "cle_geojson": "BOL"
+    "cle_geojson": "BOL",
+    "explication_drapeau": "Le rouge représente la bravoure et le sang des héros; le jaune les richesses minérales; le vert la fertilité et les ressources naturelles. Les significations sont celles traditionnellement données aux couleurs du drapeau.",
+    "certitude_symbolique": "officiel / traditionnel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bolivie"
   },
   {
     "id": 70,
@@ -244,7 +298,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BAM",
-    "cle_geojson": "BIH"
+    "cle_geojson": "BIH",
+    "explication_drapeau": "Le bleu et les étoiles évoquent l’Europe. Le triangle jaune représente la forme du pays et ses trois communautés constitutives selon l’interprétation courante; les étoiles sont conçues comme continues, symbolisant l’infini de l’Europe.",
+    "certitude_symbolique": "interprétation officielle et institutionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bosnie-Herz%C3%A9govine"
   },
   {
     "id": 72,
@@ -257,7 +314,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BWP",
-    "cle_geojson": "BWA"
+    "cle_geojson": "BWA",
+    "explication_drapeau": "Le bleu clair représente l’eau et la pluie, précieuses dans un pays aride; les bandes noires et blanches évoquent l’harmonie raciale et le zèbre, animal national.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Botswana"
   },
   {
     "id": 76,
@@ -270,7 +330,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BRL",
-    "cle_geojson": "BRA"
+    "cle_geojson": "BRA",
+    "explication_drapeau": "Le vert et le jaune sont historiquement associés aux maisons de Bragance et de Habsbourg, puis couramment interprétés comme la nature et les richesses. Le disque bleu représente le ciel de Rio de Janeiro à une date symbolique; les étoiles correspondent aux États et au District fédéral. « Ordem e Progresso » vient du positivisme.",
+    "certitude_symbolique": "historique établi; interprétations populaires pour les couleurs",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Br%C3%A9sil"
   },
   {
     "id": 84,
@@ -283,7 +346,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BZD",
-    "cle_geojson": "BLZ"
+    "cle_geojson": "BLZ",
+    "explication_drapeau": "Le bleu et le rouge sont les couleurs du parti politique qui a conduit le pays à l’indépendance, ensuite adoptées pour représenter l’unité nationale. Les deux bûcherons et l’arbre rappellent l’industrie historique du bois; la devise signifie « à l’ombre je prospère ».",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Belize"
   },
   {
     "id": 90,
@@ -296,7 +362,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SBD",
-    "cle_geojson": "SLB"
+    "cle_geojson": "SLB",
+    "explication_drapeau": "Le bleu représente l’océan, le vert la terre, et la bande jaune le soleil. Les cinq étoiles représentaient initialement les cinq groupes d’îles/provinces lors de l’indépendance; leur nombre a ensuite conservé une valeur symbolique.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%8Eles%20Salomon"
   },
   {
     "id": 96,
@@ -309,7 +378,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BND",
-    "cle_geojson": "BRN"
+    "cle_geojson": "BRN",
+    "explication_drapeau": "Le jaune est la couleur traditionnelle de la royauté. Les bandes blanche et noire rappellent les principaux ministres du sultanat. Le croissant représente l’islam et l’inscription arabe la devise nationale; les mains symbolisent la bienveillance du gouvernement.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Brunei"
   },
   {
     "id": 100,
@@ -322,7 +394,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "BGR"
+    "cle_geojson": "BGR",
+    "explication_drapeau": "Le blanc représente la paix et la liberté, le vert la richesse agricole et la nature, et le rouge le courage et le sang versé pour l’indépendance.",
+    "certitude_symbolique": "interprétation officielle / traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bulgarie"
   },
   {
     "id": 104,
@@ -335,7 +410,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MMK",
-    "cle_geojson": "MMR"
+    "cle_geojson": "MMR",
+    "explication_drapeau": "Le jaune représente la solidarité, le vert la paix et la tranquillité, et le rouge le courage. L’étoile blanche symbolise l’union et l’intégrité du pays.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Birmanie"
   },
   {
     "id": 108,
@@ -348,7 +426,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BIF",
-    "cle_geojson": "BDI"
+    "cle_geojson": "BDI",
+    "explication_drapeau": "Le blanc représente la paix; le vert l’espoir et le développement; le rouge la lutte pour l’indépendance. Les trois étoiles symbolisent les trois grands groupes ethniques du pays selon l’explication officielle, ainsi que la devise nationale : unité, travail, progrès.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Burundi"
   },
   {
     "id": 112,
@@ -361,7 +442,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "BYN",
-    "cle_geojson": "BLR"
+    "cle_geojson": "BLR",
+    "explication_drapeau": "Le rouge est associé au passé historique et aux sacrifices, le vert aux forêts et à l’espoir. Le motif ornemental traditionnel près de la hampe représente la culture, l’artisanat et l’unité du peuple biélorusse.",
+    "certitude_symbolique": "officiel / culturel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Bi%C3%A9lorussie"
   },
   {
     "id": 116,
@@ -374,7 +458,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KHR",
-    "cle_geojson": "KHM"
+    "cle_geojson": "KHM",
+    "explication_drapeau": "Le bleu représente la royauté, le rouge la nation et le blanc la religion. Angkor Vat, au centre, symbolise l’héritage khmer et la continuité historique du Cambodge.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cambodge"
   },
   {
     "id": 120,
@@ -387,7 +474,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "CMR"
+    "cle_geojson": "CMR",
+    "explication_drapeau": "Le vert représente les forêts du Sud et l’espoir, le rouge l’unité, et le jaune le soleil et les savanes du Nord. L’étoile jaune symbolise l’unité nationale.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cameroun"
   },
   {
     "id": 124,
@@ -400,7 +490,10 @@
       "repere": "Confédération"
     },
     "monnaie": "CAD",
-    "cle_geojson": "CAN"
+    "cle_geojson": "CAN",
+    "explication_drapeau": "La feuille d’érable est un emblème canadien depuis le XIXe siècle et symbolise le pays et son identité. Le rouge et le blanc sont les couleurs nationales officielles depuis 1921; aucune signification officielle unique n’est attribuée à chaque bande.",
+    "certitude_symbolique": "officiel pour les couleurs nationales et l’emblème",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Canada"
   },
   {
     "id": 132,
@@ -413,7 +506,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CVE",
-    "cle_geojson": "CPV"
+    "cle_geojson": "CPV",
+    "explication_drapeau": "Le bleu représente l’océan et le ciel; les bandes blanches et rouges la paix et l’effort; les dix étoiles représentent les principales îles de l’archipel.",
+    "certitude_symbolique": "officiel / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cap-Vert"
   },
   {
     "id": 140,
@@ -426,7 +522,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "CAF"
+    "cle_geojson": "CAF",
+    "explication_drapeau": "Le bleu évoque la liberté, le blanc la paix et la dignité, le vert l’espoir et le jaune la tolérance. La bande rouge verticale symbolise le sang commun de l’humanité et l’unité; l’étoile jaune représente l’indépendance.",
+    "certitude_symbolique": "interprétation officielle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20R%C3%A9publique%20centrafricaine"
   },
   {
     "id": 144,
@@ -439,7 +538,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LKR",
-    "cle_geojson": "LKA"
+    "cle_geojson": "LKA",
+    "explication_drapeau": "Le lion doré représente le peuple cinghalais et le courage; son épée la souveraineté. Les feuilles de pipal renvoient au bouddhisme et à ses vertus. Les bandes verte et orange représentent respectivement les communautés musulmane et tamoule; le cadre jaune symbolise l’unité.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Sri%20Lanka"
   },
   {
     "id": 148,
@@ -452,7 +554,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "TCD"
+    "cle_geojson": "TCD",
+    "explication_drapeau": "Le bleu représente le ciel et l’espoir, le jaune le soleil et le désert, et le rouge le progrès, l’unité et le sacrifice. Le drapeau combine des couleurs panafricaines et celles du modèle français.",
+    "certitude_symbolique": "interprétation officielle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tchad"
   },
   {
     "id": 152,
@@ -465,7 +570,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CLP",
-    "cle_geojson": "CHL"
+    "cle_geojson": "CHL",
+    "explication_drapeau": "Le bleu représente le ciel, le blanc la neige des Andes et le rouge le sang versé pour l’indépendance. L’étoile blanche symbolise l’honneur et le progrès.",
+    "certitude_symbolique": "officiel / traditionnel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Chili"
   },
   {
     "id": 156,
@@ -478,7 +586,10 @@
       "repere": "proclamation de la République populaire"
     },
     "monnaie": "CNY",
-    "cle_geojson": "CHN"
+    "cle_geojson": "CHN",
+    "explication_drapeau": "Le rouge représente la révolution et le communisme. La grande étoile symbolise le Parti communiste chinois; les quatre petites étoiles représentent les quatre classes sociales traditionnellement mentionnées dans l’explication de 1949, réunies autour du Parti.",
+    "certitude_symbolique": "historique officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Chine"
   },
   {
     "id": 170,
@@ -491,7 +602,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "COP",
-    "cle_geojson": "COL"
+    "cle_geojson": "COL",
+    "explication_drapeau": "Le jaune représente les richesses et la souveraineté, le bleu les mers et les deux océans, et le rouge le sang versé pour l’indépendance et le courage.",
+    "certitude_symbolique": "interprétation traditionnelle largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Colombie"
   },
   {
     "id": 174,
@@ -504,7 +618,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KMF",
-    "cle_geojson": "COM"
+    "cle_geojson": "COM",
+    "explication_drapeau": "Le vert et le croissant renvoient à l’islam. Les quatre étoiles et les quatre bandes représentent les quatre îles de l’archipel historique : Grande Comore, Anjouan, Mohéli et Mayotte.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Comores"
   },
   {
     "id": 178,
@@ -517,7 +634,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "COG"
+    "cle_geojson": "COG",
+    "explication_drapeau": "Le vert est associé à l’agriculture et aux forêts, le jaune à l’amitié et à la noblesse, et le rouge à la lutte pour l’indépendance. Les couleurs sont aussi panafricaines.",
+    "certitude_symbolique": "interprétation traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20R%C3%A9publique%20du%20Congo"
   },
   {
     "id": 180,
@@ -530,7 +650,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CDF",
-    "cle_geojson": "COD"
+    "cle_geojson": "COD",
+    "explication_drapeau": "Le bleu représente la paix, l’étoile jaune l’unité et un avenir lumineux, et la bande rouge le sang des martyrs de l’indépendance. Le jaune du contour symbolise la richesse du pays.",
+    "certitude_symbolique": "officiel / traditionnel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20R%C3%A9publique%20d%C3%A9mocratique%20du%20Congo"
   },
   {
     "id": 188,
@@ -543,7 +666,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CRC",
-    "cle_geojson": "CRI"
+    "cle_geojson": "CRI",
+    "explication_drapeau": "Le bleu représente le ciel, les possibilités et la persévérance; le blanc la paix, la sagesse et le bonheur; le rouge la chaleur du peuple et le sang versé pour la liberté. Les bandes rouges sont deux fois plus larges que les autres.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Costa%20Rica"
   },
   {
     "id": 191,
@@ -556,7 +682,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "HRV"
+    "cle_geojson": "HRV",
+    "explication_drapeau": "Les couleurs rouge, blanc et bleu sont les couleurs panslaves et historiques croates. L’écu à damier rouge et blanc est un symbole historique de la Croatie; les cinq petits écus au-dessus représentent différentes régions historiques.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Croatie"
   },
   {
     "id": 192,
@@ -569,7 +698,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CUP",
-    "cle_geojson": "CUB"
+    "cle_geojson": "CUB",
+    "explication_drapeau": "Les trois bandes bleues représentent les divisions historiques de l’île; les deux bandes blanches la pureté des idéaux indépendantistes. Le triangle rouge symbolise la force et l’égalité, et l’étoile blanche l’indépendance.",
+    "certitude_symbolique": "historique largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cuba"
   },
   {
     "id": 196,
@@ -582,7 +714,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "CYP"
+    "cle_geojson": "CYP",
+    "explication_drapeau": "La silhouette cuivrée représente l’île et rappelle ses importantes ressources de cuivre, dont le nom du métal est historiquement lié à Chypre. Les branches d’olivier symbolisent la paix entre les communautés grecque et turque.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Chypre"
   },
   {
     "id": 203,
@@ -595,7 +730,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "CZK",
-    "cle_geojson": "CZE"
+    "cle_geojson": "CZE",
+    "explication_drapeau": "Le blanc et le rouge proviennent des couleurs historiques de la Bohême; le bleu a été ajouté pour distinguer le drapeau et représente traditionnellement la Moravie. Le triangle bleu est aussi parfois interprété comme un symbole de l’unité du pays.",
+    "certitude_symbolique": "historique établi / interprétation",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tch%C3%A9quie"
   },
   {
     "id": 204,
@@ -608,7 +746,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "BEN"
+    "cle_geojson": "BEN",
+    "explication_drapeau": "Le vert représente l’espoir et le renouveau, le jaune les richesses et les savanes du Nord, et le rouge le courage des ancêtres et le sacrifice pour la patrie.",
+    "certitude_symbolique": "interprétation traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20B%C3%A9nin"
   },
   {
     "id": 208,
@@ -621,7 +762,10 @@
       "repere": "unification (date approximative)"
     },
     "monnaie": "DKK",
-    "cle_geojson": "DNK"
+    "cle_geojson": "DNK",
+    "explication_drapeau": "La croix blanche sur fond rouge est la croix scandinave et représente l’héritage chrétien du pays. La légende raconte qu’elle serait tombée du ciel lors d’une bataille au XIIIe siècle; cette origine relève de la tradition légendaire.",
+    "certitude_symbolique": "croix historique; récit d’origine légendaire",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Danemark"
   },
   {
     "id": 212,
@@ -634,7 +778,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "DMA"
+    "cle_geojson": "DMA",
+    "explication_drapeau": "Le vert représente la végétation; le jaune, le noir et le blanc symbolisent respectivement les populations d’origine africaine, les sols riches et les rivières/cascades ainsi que les héritages européens. Le perroquet Sisserou est l’oiseau national; les dix étoiles représentent les paroisses.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Dominique"
   },
   {
     "id": 214,
@@ -647,7 +794,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "DOP",
-    "cle_geojson": "DOM"
+    "cle_geojson": "DOM",
+    "explication_drapeau": "Le bleu représente la liberté, le rouge le sang versé pour l’indépendance et le blanc le salut et la paix. La croix blanche évoque la foi chrétienne; les armoiries au centre portent une Bible ouverte.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20R%C3%A9publique%20dominicaine"
   },
   {
     "id": 218,
@@ -660,7 +810,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "ECU"
+    "cle_geojson": "ECU",
+    "explication_drapeau": "Le jaune symbolise les richesses et la fertilité, le bleu le ciel et l’océan, et le rouge le sang versé pour l’indépendance. Les armoiries montrent notamment le Chimborazo, le fleuve Guayas, un bateau et un condor.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89quateur"
   },
   {
     "id": 222,
@@ -673,7 +826,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "SLV"
+    "cle_geojson": "SLV",
+    "explication_drapeau": "Le bleu représente le ciel et les deux océans qui bordent l’Amérique centrale; le blanc la paix et la concorde. Le blason central évoque les cinq États d’Amérique centrale et les idéaux républicains.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Salvador"
   },
   {
     "id": 226,
@@ -686,7 +842,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "GNQ"
+    "cle_geojson": "GNQ",
+    "explication_drapeau": "Le vert représente la végétation et l’agriculture, le blanc la paix, le rouge l’indépendance et le bleu la mer. L’arbre au centre des armoiries est le fromager, symbole national; les six étoiles représentent les territoires du pays.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Guin%C3%A9e%20%C3%A9quatoriale"
   },
   {
     "id": 231,
@@ -699,7 +858,10 @@
       "repere": "dynastie salomonide"
     },
     "monnaie": "ETB",
-    "cle_geojson": "ETH"
+    "cle_geojson": "ETH",
+    "explication_drapeau": "Le vert est associé à la terre et à l’espoir, le jaune à la paix et à l’harmonie, et le rouge au sacrifice. Les couleurs éthiopiennes ont fortement influencé le panafricanisme. L’étoile du disque bleu représente l’unité et l’égalité des peuples.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89thiopie"
   },
   {
     "id": 232,
@@ -712,7 +874,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ERN",
-    "cle_geojson": "ERI"
+    "cle_geojson": "ERI",
+    "explication_drapeau": "Le vert représente l’agriculture, le bleu la mer Rouge et le rouge le sang versé pour la libération. La couronne d’olivier et la branche reprennent un emblème utilisé après la Seconde Guerre mondiale et évoquent la paix.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89rythr%C3%A9e"
   },
   {
     "id": 233,
@@ -725,7 +890,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "EST"
+    "cle_geojson": "EST",
+    "explication_drapeau": "Le bleu représente le ciel, les lacs et la fidélité aux idées nationales; le noir la terre, le passé difficile et les manteaux traditionnels; le blanc la neige, la lumière et l’espoir d’avenir.",
+    "certitude_symbolique": "interprétation nationale largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Estonie"
   },
   {
     "id": 242,
@@ -738,7 +906,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "FJD",
-    "cle_geojson": "FJI"
+    "cle_geojson": "FJI",
+    "explication_drapeau": "Le bleu clair évoque l’océan Pacifique. L’Union Jack rappelle les liens historiques avec le Royaume-Uni; l’écu reprend des symboles agricoles et le lion britannique, témoignant de l’histoire du pays.",
+    "certitude_symbolique": "historique / officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Fidji"
   },
   {
     "id": 246,
@@ -751,7 +922,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "FIN"
+    "cle_geojson": "FIN",
+    "explication_drapeau": "La croix bleue représente les lacs et le ciel; le fond blanc évoque la neige. La croix scandinave souligne l’héritage nordique et chrétien.",
+    "certitude_symbolique": "interprétation officielle / largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Finlande"
   },
   {
     "id": 250,
@@ -764,7 +938,10 @@
       "repere": "traité de Verdun"
     },
     "monnaie": "EUR",
-    "cle_geojson": "FRA"
+    "cle_geojson": "FRA",
+    "explication_drapeau": "Le bleu et le rouge sont les couleurs historiques de Paris; le blanc était associé à la monarchie. Leur réunion est devenue un symbole de la Révolution française et de l’unité nationale. Les explications symboliques précises varient selon les récits historiques.",
+    "certitude_symbolique": "historique établi; interprétation des couleurs variable",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20France"
   },
   {
     "id": 262,
@@ -777,7 +954,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "DJF",
-    "cle_geojson": "DJI"
+    "cle_geojson": "DJI",
+    "explication_drapeau": "Le bleu représente la mer et le ciel ainsi que les Issas; le vert la terre et les Afars; le blanc la paix. L’étoile rouge symbolise l’unité et l’indépendance.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Djibouti"
   },
   {
     "id": 266,
@@ -790,7 +970,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XAF",
-    "cle_geojson": "GAB"
+    "cle_geojson": "GAB",
+    "explication_drapeau": "Le vert représente les forêts et les ressources naturelles, le jaune l’équateur qui traverse le pays et le soleil, et le bleu l’océan Atlantique.",
+    "certitude_symbolique": "officiel / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Gabon"
   },
   {
     "id": 268,
@@ -803,7 +986,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GEL",
-    "cle_geojson": "GEO"
+    "cle_geojson": "GEO",
+    "explication_drapeau": "Les cinq croix rouges sur fond blanc sont un symbole chrétien ancien, souvent associé à saint Georges, saint patron du pays. Le drapeau est lié à l’histoire médiévale géorgienne et a été réadopté en 2004.",
+    "certitude_symbolique": "historique largement établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20G%C3%A9orgie"
   },
   {
     "id": 270,
@@ -816,7 +1002,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GMD",
-    "cle_geojson": "GMB"
+    "cle_geojson": "GMB",
+    "explication_drapeau": "Le rouge représente le soleil et les savanes, le bleu le fleuve Gambie, le vert les forêts et l’agriculture, et les fines bandes blanches la paix et l’unité.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Gambie"
   },
   {
     "id": 275,
@@ -829,7 +1018,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ILS",
-    "cle_geojson": "PSE"
+    "cle_geojson": "PSE",
+    "explication_drapeau": "Les couleurs noire, blanche et verte avec le triangle rouge sont les couleurs panarabes, associées à l’histoire du mouvement national arabe et à la révolte arabe. Les interprétations poétiques des couleurs existent, mais leur portée principale est historique et politique.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Palestine"
   },
   {
     "id": 276,
@@ -842,7 +1034,10 @@
       "repere": "fondation de la République fédérale"
     },
     "monnaie": "EUR",
-    "cle_geojson": "DEU"
+    "cle_geojson": "DEU",
+    "explication_drapeau": "Le noir, le rouge et l’or sont associés au mouvement libéral et national allemand du XIXe siècle, notamment aux volontaires des guerres de libération et au parlement de Francfort. Ils symbolisent aujourd’hui l’unité, la liberté et la démocratie.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Allemagne"
   },
   {
     "id": 288,
@@ -855,7 +1050,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GHS",
-    "cle_geojson": "GHA"
+    "cle_geojson": "GHA",
+    "explication_drapeau": "Le rouge rappelle le sang versé pour l’indépendance, l’or les richesses minérales, et le vert les forêts et l’agriculture. L’étoile noire symbolise la liberté africaine et l’unité panafricaine.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Ghana"
   },
   {
     "id": 296,
@@ -868,7 +1066,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AUD",
-    "cle_geojson": "KIR"
+    "cle_geojson": "KIR",
+    "explication_drapeau": "Le soleil levant représente l’équateur et la position du pays dans le Pacifique; les vagues bleues et blanches représentent l’océan et les trois grands groupes d’îles. La frégate symbolise la liberté, la puissance maritime et la culture locale.",
+    "certitude_symbolique": "officiel / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Kiribati"
   },
   {
     "id": 300,
@@ -881,7 +1082,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "GRC"
+    "cle_geojson": "GRC",
+    "explication_drapeau": "Le bleu et le blanc sont associés à la mer, au ciel et à la pureté. La croix blanche représente la tradition chrétienne orthodoxe. Les neuf bandes sont souvent reliées aux neuf syllabes de la devise de la guerre d’indépendance, mais cette explication n’est pas unanimement établie.",
+    "certitude_symbolique": "croix et couleurs historiques; neuf bandes discutées",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Gr%C3%A8ce"
   },
   {
     "id": 308,
@@ -894,7 +1098,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "GRD"
+    "cle_geojson": "GRD",
+    "explication_drapeau": "Le rouge représente le courage et la vitalité, le jaune la sagesse et le soleil, et le vert l’agriculture. Les sept étoiles représentent les sept paroisses; le clou de girofle évoque la principale culture d’exportation.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Grenade"
   },
   {
     "id": 320,
@@ -907,7 +1114,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GTQ",
-    "cle_geojson": "GTM"
+    "cle_geojson": "GTM",
+    "explication_drapeau": "Le bleu représente les océans Pacifique et Atlantique, le blanc la paix et la pureté. Le quetzal est l’oiseau national et symbolise la liberté; le parchemin rappelle l’indépendance, avec des fusils et des épées comme symboles de défense et d’honneur.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Guatemala"
   },
   {
     "id": 324,
@@ -920,7 +1130,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GNF",
-    "cle_geojson": "GIN"
+    "cle_geojson": "GIN",
+    "explication_drapeau": "Le rouge représente le sacrifice et le travail, le jaune les richesses minières et le soleil, et le vert la végétation et l’agriculture. Les couleurs sont aussi panafricaines.",
+    "certitude_symbolique": "officiel / panafricain",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Guin%C3%A9e"
   },
   {
     "id": 328,
@@ -933,7 +1146,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "GYD",
-    "cle_geojson": "GUY"
+    "cle_geojson": "GUY",
+    "explication_drapeau": "Le vert représente les forêts et l’agriculture, le blanc les rivières et l’eau, l’or les ressources minérales, le noir la résistance et le rouge l’ardeur et le sacrifice. La pointe dorée est surnommée la pointe de flèche dorée.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Guyana"
   },
   {
     "id": 332,
@@ -946,7 +1162,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "HTG",
-    "cle_geojson": "HTI"
+    "cle_geojson": "HTI",
+    "explication_drapeau": "Le bleu et le rouge sont liés à la révolution haïtienne et à l’union des populations noires et métisses contre le pouvoir colonial. Les armoiries représentent notamment un palmier de la liberté, des armes et la devise « L’Union fait la force ».",
+    "certitude_symbolique": "historique largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Ha%C3%AFti"
   },
   {
     "id": 336,
@@ -959,7 +1178,10 @@
       "repere": "accords du Latran"
     },
     "monnaie": "EUR",
-    "cle_geojson": "VAT"
+    "cle_geojson": "VAT",
+    "explication_drapeau": "Le jaune et le blanc sont les couleurs des clés de saint Pierre, l’or et l’argent. Les clés croisées représentent le pouvoir spirituel et temporel confié à la papauté; la tiare papale surmonte l’emblème.",
+    "certitude_symbolique": "officiel / héraldique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Vatican"
   },
   {
     "id": 340,
@@ -972,7 +1194,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "HNL",
-    "cle_geojson": "HND"
+    "cle_geojson": "HND",
+    "explication_drapeau": "Les deux bandes bleues représentent les océans Pacifique et Atlantique; la bande blanche la paix et la prospérité. Les cinq étoiles évoquent les cinq pays de l’ancienne République fédérale d’Amérique centrale et l’espoir de leur union.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Honduras"
   },
   {
     "id": 348,
@@ -985,7 +1210,10 @@
       "repere": "fondation du royaume"
     },
     "monnaie": "HUF",
-    "cle_geojson": "HUN"
+    "cle_geojson": "HUN",
+    "explication_drapeau": "Le rouge est associé à la force, le blanc à la fidélité et le vert à l’espoir dans l’interprétation traditionnelle. Les trois couleurs proviennent des armoiries historiques hongroises.",
+    "certitude_symbolique": "historique / traditionnel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Hongrie"
   },
   {
     "id": 352,
@@ -998,7 +1226,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ISK",
-    "cle_geojson": "ISL"
+    "cle_geojson": "ISL",
+    "explication_drapeau": "La croix scandinave rappelle l’héritage nordique et chrétien. Le rouge représente le feu volcanique, le blanc la glace et la neige, et le bleu l’océan et le ciel.",
+    "certitude_symbolique": "interprétation nationale largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Islande"
   },
   {
     "id": 356,
@@ -1011,7 +1242,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "INR",
-    "cle_geojson": "IND"
+    "cle_geojson": "IND",
+    "explication_drapeau": "Le safran symbolise le courage et le sacrifice, le blanc la vérité et la paix, et le vert la foi, la fertilité et la prospérité. Le chakra bleu d’Ashoka représente la loi du dharma, le mouvement et le progrès.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Inde"
   },
   {
     "id": 360,
@@ -1024,7 +1258,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "IDR",
-    "cle_geojson": "IDN"
+    "cle_geojson": "IDN",
+    "explication_drapeau": "Le rouge symbolise le courage et le blanc la pureté. Les deux couleurs sont également associées à des traditions anciennes de l’archipel et à l’étendard historique de Majapahit.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Indon%C3%A9sie"
   },
   {
     "id": 364,
@@ -1037,7 +1274,10 @@
       "repere": "République islamique"
     },
     "monnaie": "IRR",
-    "cle_geojson": "IRN"
+    "cle_geojson": "IRN",
+    "explication_drapeau": "Le vert est associé à l’islam, le blanc à la paix et le rouge au courage et au sang des martyrs. L’emblème central stylise le mot « Allah » et les motifs « Allahu Akbar » répétés le long des bandes rappellent la révolution de 1979.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Iran"
   },
   {
     "id": 368,
@@ -1050,7 +1290,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "IQD",
-    "cle_geojson": "IRQ"
+    "cle_geojson": "IRQ",
+    "explication_drapeau": "Le rouge, le blanc, le noir et le vert sont les couleurs panarabes. L’inscription « Allahu Akbar » signifie « Dieu est le plus grand »; elle a été ajoutée en 1991 et conservée après des modifications de calligraphie.",
+    "certitude_symbolique": "historique / officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Irak"
   },
   {
     "id": 372,
@@ -1063,7 +1306,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "IRL"
+    "cle_geojson": "IRL",
+    "explication_drapeau": "Le vert représente la tradition nationaliste et catholique, l’orange les partisans de Guillaume d’Orange et la tradition protestante, et le blanc la paix et l’union souhaitée entre les deux communautés.",
+    "certitude_symbolique": "interprétation historique largement admise",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Irlande"
   },
   {
     "id": 376,
@@ -1076,7 +1322,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ILS",
-    "cle_geojson": "ISR"
+    "cle_geojson": "ISR",
+    "explication_drapeau": "Le bleu et le blanc s’inspirent du talit, le châle de prière juif. L’étoile de David est un symbole juif ancien devenu emblème du peuple juif et du mouvement sioniste.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Isra%C3%ABl"
   },
   {
     "id": 380,
@@ -1089,7 +1338,10 @@
       "repere": "unification"
     },
     "monnaie": "EUR",
-    "cle_geojson": "ITA"
+    "cle_geojson": "ITA",
+    "explication_drapeau": "Le vert, le blanc et le rouge sont associés au mouvement républicain et aux guerres d’indépendance du XIXe siècle. Des interprétations populaires les relient aussi aux paysages ou à des vertus, mais elles ne sont pas la seule explication historique.",
+    "certitude_symbolique": "historique établi; lectures symboliques variables",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Italie"
   },
   {
     "id": 384,
@@ -1102,7 +1354,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "CIV"
+    "cle_geojson": "CIV",
+    "explication_drapeau": "L’orange représente la savane et la terre, le blanc la paix et l’unité, et le vert l’espoir et les forêts du Sud. Les couleurs rappellent aussi les paysages contrastés du pays.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20C%C3%B4te%20d%E2%80%99Ivoire"
   },
   {
     "id": 388,
@@ -1115,7 +1370,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "JMD",
-    "cle_geojson": "JAM"
+    "cle_geojson": "JAM",
+    "explication_drapeau": "Le noir représente les difficultés surmontées et celles à venir, le vert l’espoir et les ressources agricoles, et l’or la lumière du soleil ainsi que la richesse naturelle.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Jama%C3%AFque"
   },
   {
     "id": 392,
@@ -1128,7 +1386,10 @@
       "repere": "fondation traditionnelle"
     },
     "monnaie": "JPY",
-    "cle_geojson": "JPN"
+    "cle_geojson": "JPN",
+    "explication_drapeau": "Le disque rouge représente le soleil, auquel le Japon est traditionnellement associé comme le « pays du Soleil levant ». Le fond blanc évoque la pureté et l’honnêteté dans l’interprétation courante.",
+    "certitude_symbolique": "symbole historique établi; interprétation du blanc traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Japon"
   },
   {
     "id": 398,
@@ -1141,7 +1402,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KZT",
-    "cle_geojson": "KAZ"
+    "cle_geojson": "KAZ",
+    "explication_drapeau": "Le bleu ciel représente le ciel, l’unité et les peuples turciques; le soleil symbolise la prospérité et l’énergie; l’aigle des steppes la liberté et l’indépendance. Le motif vertical est un ornement traditionnel kazakh.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Kazakhstan"
   },
   {
     "id": 400,
@@ -1154,7 +1418,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "JOD",
-    "cle_geojson": "JOR"
+    "cle_geojson": "JOR",
+    "explication_drapeau": "Les bandes noire, blanche et verte sont les couleurs historiques des dynasties abbasside, omeyyade et fatimide; le triangle rouge représente la dynastie hachémite et la Grande Révolte arabe. L’étoile à sept branches renvoie aux sept versets de la première sourate du Coran et à l’unité arabe.",
+    "certitude_symbolique": "historique / officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Jordanie"
   },
   {
     "id": 404,
@@ -1167,7 +1434,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KES",
-    "cle_geojson": "KEN"
+    "cle_geojson": "KEN",
+    "explication_drapeau": "Le noir représente le peuple, le rouge le sang versé pour la liberté et le vert les ressources naturelles. Les bandes blanches symbolisent la paix; le bouclier masaï et les lances représentent la défense de la liberté.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Kenya"
   },
   {
     "id": 408,
@@ -1180,7 +1450,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KPW",
-    "cle_geojson": "PRK"
+    "cle_geojson": "PRK",
+    "explication_drapeau": "Le rouge représente les traditions révolutionnaires; les bandes blanches la pureté et la dignité; le bleu la souveraineté et la paix. L’étoile rouge symbolise le communisme et la révolution.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cor%C3%A9e%20du%20Nord"
   },
   {
     "id": 410,
@@ -1193,7 +1466,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KRW",
-    "cle_geojson": "KOR"
+    "cle_geojson": "KOR",
+    "explication_drapeau": "Le fond blanc représente la paix et la pureté. Le taegeuk rouge et bleu symbolise l’équilibre des forces complémentaires de l’univers; les quatre trigrammes noirs représentent des principes cosmiques (ciel, terre, eau et feu).",
+    "certitude_symbolique": "officiel / philosophie traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Cor%C3%A9e%20du%20Sud"
   },
   {
     "id": 414,
@@ -1206,7 +1482,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KWD",
-    "cle_geojson": "KWT"
+    "cle_geojson": "KWT",
+    "explication_drapeau": "Les couleurs noire, verte, blanche et rouge sont les couleurs panarabes. Elles sont traditionnellement associées à des vers historiques sur les dynasties et l’histoire arabe.",
+    "certitude_symbolique": "historique / panarabe",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Kowe%C3%AFt"
   },
   {
     "id": 417,
@@ -1219,7 +1498,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "KGS",
-    "cle_geojson": "KGZ"
+    "cle_geojson": "KGZ",
+    "explication_drapeau": "Le fond rouge est associé au courage et à l’étendard légendaire du héros Manas. Le soleil représente la paix et la richesse; ses quarante rayons renvoient aux quarante tribus unies par Manas. Le tunduk au centre est la couronne circulaire de la yourte.",
+    "certitude_symbolique": "officiel / légendaire pour Manas",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Kirghizistan"
   },
   {
     "id": 418,
@@ -1232,7 +1514,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LAK",
-    "cle_geojson": "LAO"
+    "cle_geojson": "LAO",
+    "explication_drapeau": "Le rouge représente le sang versé pour l’indépendance, le bleu la richesse et le Mékong, et le disque blanc la lune au-dessus du Mékong ainsi que l’unité du peuple.",
+    "certitude_symbolique": "officiel / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Laos"
   },
   {
     "id": 422,
@@ -1245,7 +1530,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LBP",
-    "cle_geojson": "LBN"
+    "cle_geojson": "LBN",
+    "explication_drapeau": "Le rouge représente le sacrifice et le blanc la paix et la neige du mont Liban. Le cèdre est un symbole biblique et historique du pays, associé à la longévité, à la force et à la sainteté.",
+    "certitude_symbolique": "officiel / historique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Liban"
   },
   {
     "id": 426,
@@ -1258,7 +1546,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LSL",
-    "cle_geojson": "LSO"
+    "cle_geojson": "LSO",
+    "explication_drapeau": "Le bleu représente la pluie, le blanc la paix et le vert la prospérité. Le chapeau basotho noir, le mokorotlo, symbolise l’identité et la culture nationales.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Lesotho"
   },
   {
     "id": 428,
@@ -1271,7 +1562,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "LVA"
+    "cle_geojson": "LVA",
+    "explication_drapeau": "Le rouge carmin est traditionnellement associé au sang d’un chef letton blessé, tandis que la bande blanche représenterait le drap sur lequel il reposait. Cette origine est liée à une chronique médiévale et comporte une dimension légendaire.",
+    "certitude_symbolique": "tradition historique; origine partiellement légendaire",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Lettonie"
   },
   {
     "id": 430,
@@ -1284,7 +1578,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LRD",
-    "cle_geojson": "LBR"
+    "cle_geojson": "LBR",
+    "explication_drapeau": "Les bandes rouges et blanches et l’étoile blanche s’inspirent du drapeau américain, en référence à la fondation du Liberia par des personnes anciennement esclavisées venues des États-Unis. L’étoile symbolise le premier État indépendant d’Afrique moderne selon cette tradition.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Liberia"
   },
   {
     "id": 434,
@@ -1297,7 +1594,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "LYD",
-    "cle_geojson": "LBY"
+    "cle_geojson": "LBY",
+    "explication_drapeau": "Le rouge, le noir et le vert sont les couleurs historiques du mouvement national libyen; le noir rappelle notamment l’émirat de Cyrénaïque. Le croissant et l’étoile sont des symboles associés à l’islam.",
+    "certitude_symbolique": "historique / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Libye"
   },
   {
     "id": 438,
@@ -1310,7 +1610,10 @@
       "repere": "souveraineté"
     },
     "monnaie": "CHF",
-    "cle_geojson": "LIE"
+    "cle_geojson": "LIE",
+    "explication_drapeau": "Le bleu représente le ciel et le rouge les foyers allumés le soir. La couronne ducale a été ajoutée pour souligner la monarchie et l’unité du peuple et du prince.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Liechtenstein"
   },
   {
     "id": 440,
@@ -1323,7 +1626,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "LTU"
+    "cle_geojson": "LTU",
+    "explication_drapeau": "Le jaune représente le soleil, la lumière et la prospérité; le vert la nature, la liberté et l’espoir; le rouge le courage et le sang versé pour la patrie.",
+    "certitude_symbolique": "interprétation officielle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Lituanie"
   },
   {
     "id": 442,
@@ -1336,7 +1642,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "LUX"
+    "cle_geojson": "LUX",
+    "explication_drapeau": "Le rouge, le blanc et le bleu clair proviennent des couleurs historiques du grand-duché et de ses armoiries. Le drapeau est proche de celui des Pays-Bas, mais son bleu est plus clair.",
+    "certitude_symbolique": "historique établi; symbolique précise non fixée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Luxembourg"
   },
   {
     "id": 450,
@@ -1349,7 +1658,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MGA",
-    "cle_geojson": "MDG"
+    "cle_geojson": "MDG",
+    "explication_drapeau": "Le blanc et le rouge rappellent les couleurs du royaume de Merina; le vert est associé aux populations côtières et à l’espoir. Le drapeau évoque l’histoire du royaume et l’unité nationale.",
+    "certitude_symbolique": "historique largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Madagascar"
   },
   {
     "id": 454,
@@ -1362,7 +1674,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MWK",
-    "cle_geojson": "MWI"
+    "cle_geojson": "MWI",
+    "explication_drapeau": "Le noir représente les peuples africains, le rouge le sang versé pour la liberté et le vert la nature. Le soleil rouge levant symbolise l’aube de la liberté et l’unité africaine.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Malawi"
   },
   {
     "id": 458,
@@ -1375,7 +1690,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MYR",
-    "cle_geojson": "MYS"
+    "cle_geojson": "MYS",
+    "explication_drapeau": "Les quatorze bandes et les quatorze pointes de l’étoile représentent les treize États et les territoires fédéraux. Le croissant symbolise l’islam, le jaune la royauté, et le bleu l’unité du peuple.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Malaisie"
   },
   {
     "id": 462,
@@ -1388,7 +1706,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MVR",
-    "cle_geojson": "MDV"
+    "cle_geojson": "MDV",
+    "explication_drapeau": "Le rouge représente le courage des héros, le vert la paix et la prospérité, et le croissant blanc l’islam, religion d’État.",
+    "certitude_symbolique": "officiel / largement admis",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Maldives"
   },
   {
     "id": 466,
@@ -1401,7 +1722,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "MLI"
+    "cle_geojson": "MLI",
+    "explication_drapeau": "Le vert, le jaune et le rouge sont les couleurs panafricaines, associées à l’unité africaine, aux ressources et à la lutte pour l’indépendance. Le drapeau malien ne comporte pas d’emblème central.",
+    "certitude_symbolique": "historique / panafricain",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mali"
   },
   {
     "id": 470,
@@ -1414,7 +1738,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "MLT"
+    "cle_geojson": "MLT",
+    "explication_drapeau": "Le blanc et le rouge sont les couleurs traditionnelles de Malte. La croix de George, dans le canton, a été décernée à l’île par le roi George VI en reconnaissance du courage de sa population pendant la Seconde Guerre mondiale.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Malte"
   },
   {
     "id": 478,
@@ -1427,7 +1754,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MRU",
-    "cle_geojson": "MRT"
+    "cle_geojson": "MRT",
+    "explication_drapeau": "Le vert et le croissant avec l’étoile symbolisent l’islam. Les bandes rouges ajoutées en 2017 représentent le sang versé par les Mauritaniens dans la défense de leur territoire.",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mauritanie"
   },
   {
     "id": 480,
@@ -1440,7 +1770,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MUR",
-    "cle_geojson": "MUS"
+    "cle_geojson": "MUS",
+    "explication_drapeau": "Les quatre bandes représentent le rouge pour la lutte pour la liberté, le bleu pour l’océan Indien, le jaune pour la lumière de l’indépendance et le vert pour l’agriculture et la végétation.",
+    "certitude_symbolique": "interprétation officielle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Maurice"
   },
   {
     "id": 484,
@@ -1453,7 +1786,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MXN",
-    "cle_geojson": "MEX"
+    "cle_geojson": "MEX",
+    "explication_drapeau": "Le vert, le blanc et le rouge sont issus du mouvement indépendantiste. Les significations ont évolué; aujourd’hui, on associe souvent le vert à l’espoir, le blanc à l’unité et le rouge au sang des héros. L’aigle dévorant un serpent sur un cactus reprend le récit fondateur de Tenochtitlan.",
+    "certitude_symbolique": "historique établi; interprétations des couleurs évolutives",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mexique"
   },
   {
     "id": 492,
@@ -1466,7 +1802,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "MCO"
+    "cle_geojson": "MCO",
+    "explication_drapeau": "Le rouge et le blanc sont les couleurs de la maison Grimaldi, utilisées depuis des siècles. Elles proviennent des armoiries de la famille princière.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Monaco"
   },
   {
     "id": 496,
@@ -1479,7 +1818,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MNT",
-    "cle_geojson": "MNG"
+    "cle_geojson": "MNG",
+    "explication_drapeau": "Le rouge est associé au progrès et à la prospérité, le bleu au ciel éternel. Le symbole doré Soyombo représente notamment le feu, le soleil, la lune, la terre, l’eau et le yin-yang, ainsi que l’indépendance et la liberté.",
+    "certitude_symbolique": "officiel / symbolique traditionnelle",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mongolie"
   },
   {
     "id": 498,
@@ -1492,7 +1834,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MDL",
-    "cle_geojson": "MDA"
+    "cle_geojson": "MDA",
+    "explication_drapeau": "Le bleu, le jaune et le rouge sont les couleurs historiques roumaines et moldaves. L’aigle aux armoiries tient une croix et porte un rameau et un sceptre; l’écu sur sa poitrine porte une tête d’aurochs, emblème historique de la Moldavie.",
+    "certitude_symbolique": "historique établi",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Moldavie"
   },
   {
     "id": 499,
@@ -1505,7 +1850,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "MNE"
+    "cle_geojson": "MNE",
+    "explication_drapeau": "Le rouge et l’or sont les couleurs historiques du royaume et de la dynastie Petrović-Njegoš. L’aigle bicéphale et le lion sur l’écu renvoient à l’héritage dynastique et à la souveraineté.",
+    "certitude_symbolique": "historique / héraldique",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mont%C3%A9n%C3%A9gro"
   },
   {
     "id": 504,
@@ -1518,7 +1866,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MAD",
-    "cle_geojson": "MAR"
+    "cle_geojson": "MAR",
+    "explication_drapeau": "Le rouge est la couleur historique de la dynastie alaouite et de la souveraineté marocaine. Le pentagramme vert, appelé sceau de Salomon, représente notamment la religion et la sagesse; ses cinq branches sont aussi associées aux cinq piliers de l’islam dans certaines interprétations.",
+    "certitude_symbolique": "historique établi; interprétation du pentagramme variable",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Maroc"
   },
   {
     "id": 508,
@@ -1531,7 +1882,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MZN",
-    "cle_geojson": "MOZ"
+    "cle_geojson": "MOZ",
+    "explication_drapeau": "Le vert représente la richesse agricole, le noir le continent africain, le jaune les ressources minérales et le blanc la paix; le rouge rappelle la lutte pour l’indépendance. L’emblème associe une étoile (solidarité), un livre (éducation), une houe (agriculture) et un fusil (défense).",
+    "certitude_symbolique": "officiel",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mozambique"
   },
   {
     "id": 512,
@@ -1544,7 +1898,10 @@
       "repere": "expulsion des Portugais"
     },
     "monnaie": "OMR",
-    "cle_geojson": "OMN"
+    "cle_geojson": "OMN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Oman"
   },
   {
     "id": 516,
@@ -1557,7 +1914,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "NAD",
-    "cle_geojson": "NAM"
+    "cle_geojson": "NAM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Namibie"
   },
   {
     "id": 520,
@@ -1570,7 +1930,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AUD",
-    "cle_geojson": "NRU"
+    "cle_geojson": "NRU",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Nauru"
   },
   {
     "id": 524,
@@ -1583,7 +1946,10 @@
       "repere": "unification"
     },
     "monnaie": "NPR",
-    "cle_geojson": "NPL"
+    "cle_geojson": "NPL",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20N%C3%A9pal"
   },
   {
     "id": 528,
@@ -1596,7 +1962,10 @@
       "repere": "acte d’abjuration"
     },
     "monnaie": "EUR",
-    "cle_geojson": "NLD"
+    "cle_geojson": "NLD",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Pays-Bas"
   },
   {
     "id": 548,
@@ -1609,7 +1978,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "VUV",
-    "cle_geojson": "VUT"
+    "cle_geojson": "VUT",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Vanuatu"
   },
   {
     "id": 554,
@@ -1622,7 +1994,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "NZD",
-    "cle_geojson": "NZL"
+    "cle_geojson": "NZL",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Nouvelle-Z%C3%A9lande"
   },
   {
     "id": 558,
@@ -1635,7 +2010,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "NIO",
-    "cle_geojson": "NIC"
+    "cle_geojson": "NIC",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Nicaragua"
   },
   {
     "id": 562,
@@ -1648,7 +2026,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "NER"
+    "cle_geojson": "NER",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Niger"
   },
   {
     "id": 566,
@@ -1661,7 +2042,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "NGN",
-    "cle_geojson": "NGA"
+    "cle_geojson": "NGA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Nigeria"
   },
   {
     "id": 578,
@@ -1674,7 +2058,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "NOK",
-    "cle_geojson": "NOR"
+    "cle_geojson": "NOR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Norv%C3%A8ge"
   },
   {
     "id": 583,
@@ -1687,7 +2074,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "FSM"
+    "cle_geojson": "FSM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Micron%C3%A9sie"
   },
   {
     "id": 584,
@@ -1700,7 +2090,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "MHL"
+    "cle_geojson": "MHL",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%8Eles%20Marshall"
   },
   {
     "id": 585,
@@ -1713,7 +2106,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "PLW"
+    "cle_geojson": "PLW",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Palaos"
   },
   {
     "id": 586,
@@ -1726,7 +2122,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PKR",
-    "cle_geojson": "PAK"
+    "cle_geojson": "PAK",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Pakistan"
   },
   {
     "id": 591,
@@ -1739,7 +2138,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PAB",
-    "cle_geojson": "PAN"
+    "cle_geojson": "PAN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Panama"
   },
   {
     "id": 598,
@@ -1752,7 +2154,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PGK",
-    "cle_geojson": "PNG"
+    "cle_geojson": "PNG",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Papouasie-Nouvelle-Guin%C3%A9e"
   },
   {
     "id": 600,
@@ -1765,7 +2170,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PYG",
-    "cle_geojson": "PRY"
+    "cle_geojson": "PRY",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Paraguay"
   },
   {
     "id": 604,
@@ -1778,7 +2186,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PEN",
-    "cle_geojson": "PER"
+    "cle_geojson": "PER",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20P%C3%A9rou"
   },
   {
     "id": 608,
@@ -1791,7 +2202,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PHP",
-    "cle_geojson": "PHL"
+    "cle_geojson": "PHL",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Philippines"
   },
   {
     "id": 616,
@@ -1804,7 +2218,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "PLN",
-    "cle_geojson": "POL"
+    "cle_geojson": "POL",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Pologne"
   },
   {
     "id": 620,
@@ -1817,7 +2234,10 @@
       "repere": "reconnaissance du royaume"
     },
     "monnaie": "EUR",
-    "cle_geojson": "PRT"
+    "cle_geojson": "PRT",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Portugal"
   },
   {
     "id": 624,
@@ -1830,7 +2250,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "GNB"
+    "cle_geojson": "GNB",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Guin%C3%A9e-Bissau"
   },
   {
     "id": 626,
@@ -1843,7 +2266,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "TLS"
+    "cle_geojson": "TLS",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Timor%20oriental"
   },
   {
     "id": 634,
@@ -1856,7 +2282,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "QAR",
-    "cle_geojson": "QAT"
+    "cle_geojson": "QAT",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Qatar"
   },
   {
     "id": 642,
@@ -1869,7 +2298,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "RON",
-    "cle_geojson": "ROU"
+    "cle_geojson": "ROU",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Roumanie"
   },
   {
     "id": 643,
@@ -1882,7 +2314,10 @@
       "repere": "Fédération de Russie"
     },
     "monnaie": "RUB",
-    "cle_geojson": "RUS"
+    "cle_geojson": "RUS",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Russie"
   },
   {
     "id": 646,
@@ -1895,7 +2330,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "RWF",
-    "cle_geojson": "RWA"
+    "cle_geojson": "RWA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Rwanda"
   },
   {
     "id": 659,
@@ -1908,7 +2346,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "KNA"
+    "cle_geojson": "KNA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Saint-Christophe-et-Ni%C3%A9v%C3%A8s"
   },
   {
     "id": 662,
@@ -1921,7 +2362,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "LCA"
+    "cle_geojson": "LCA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Sainte-Lucie"
   },
   {
     "id": 670,
@@ -1934,7 +2378,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XCD",
-    "cle_geojson": "VCT"
+    "cle_geojson": "VCT",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Saint-Vincent-et-les-Grenadines"
   },
   {
     "id": 674,
@@ -1947,7 +2394,10 @@
       "repere": "fondation traditionnelle"
     },
     "monnaie": "EUR",
-    "cle_geojson": "SMR"
+    "cle_geojson": "SMR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Saint-Marin"
   },
   {
     "id": 678,
@@ -1960,7 +2410,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "STN",
-    "cle_geojson": "STP"
+    "cle_geojson": "STP",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Sao%20Tom%C3%A9-et-Principe"
   },
   {
     "id": 682,
@@ -1973,7 +2426,10 @@
       "repere": "fondation du royaume"
     },
     "monnaie": "SAR",
-    "cle_geojson": "SAU"
+    "cle_geojson": "SAU",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Arabie%20saoudite"
   },
   {
     "id": 686,
@@ -1986,7 +2442,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "SEN"
+    "cle_geojson": "SEN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20S%C3%A9n%C3%A9gal"
   },
   {
     "id": 688,
@@ -1999,7 +2458,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "RSD",
-    "cle_geojson": "SRB"
+    "cle_geojson": "SRB",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Serbie"
   },
   {
     "id": 690,
@@ -2012,7 +2474,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SCR",
-    "cle_geojson": "SYC"
+    "cle_geojson": "SYC",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Seychelles"
   },
   {
     "id": 694,
@@ -2025,7 +2490,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SLE",
-    "cle_geojson": "SLE"
+    "cle_geojson": "SLE",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Sierra%20Leone"
   },
   {
     "id": 702,
@@ -2038,7 +2506,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SGD",
-    "cle_geojson": "SGP"
+    "cle_geojson": "SGP",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Singapour"
   },
   {
     "id": 703,
@@ -2051,7 +2522,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "SVK"
+    "cle_geojson": "SVK",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Slovaquie"
   },
   {
     "id": 704,
@@ -2064,7 +2538,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "VND",
-    "cle_geojson": "VNM"
+    "cle_geojson": "VNM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Vi%C3%AAt%20Nam"
   },
   {
     "id": 705,
@@ -2077,7 +2554,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "EUR",
-    "cle_geojson": "SVN"
+    "cle_geojson": "SVN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Slov%C3%A9nie"
   },
   {
     "id": 706,
@@ -2090,7 +2570,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SOS",
-    "cle_geojson": "SOM"
+    "cle_geojson": "SOM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Somalie"
   },
   {
     "id": 710,
@@ -2103,7 +2586,10 @@
       "repere": "Union d’Afrique du Sud"
     },
     "monnaie": "ZAR",
-    "cle_geojson": "ZAF"
+    "cle_geojson": "ZAF",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Afrique%20du%20Sud"
   },
   {
     "id": 716,
@@ -2116,7 +2602,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ZWG",
-    "cle_geojson": "ZWE"
+    "cle_geojson": "ZWE",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Zimbabwe"
   },
   {
     "id": 724,
@@ -2129,7 +2618,10 @@
       "repere": "union des couronnes"
     },
     "monnaie": "EUR",
-    "cle_geojson": "ESP"
+    "cle_geojson": "ESP",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Espagne"
   },
   {
     "id": 728,
@@ -2142,7 +2634,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SSP",
-    "cle_geojson": "SSD"
+    "cle_geojson": "SSD",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Soudan%20du%20Sud"
   },
   {
     "id": 729,
@@ -2155,7 +2650,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SDG",
-    "cle_geojson": "SDN"
+    "cle_geojson": "SDN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Soudan"
   },
   {
     "id": 740,
@@ -2168,7 +2666,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SRD",
-    "cle_geojson": "SUR"
+    "cle_geojson": "SUR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Suriname"
   },
   {
     "id": 748,
@@ -2181,7 +2682,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SZL",
-    "cle_geojson": "SWZ"
+    "cle_geojson": "SWZ",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Eswatini"
   },
   {
     "id": 752,
@@ -2194,7 +2698,10 @@
       "repere": "fin de l’Union de Kalmar"
     },
     "monnaie": "SEK",
-    "cle_geojson": "SWE"
+    "cle_geojson": "SWE",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Su%C3%A8de"
   },
   {
     "id": 756,
@@ -2207,7 +2714,10 @@
       "repere": "pacte fédéral"
     },
     "monnaie": "CHF",
-    "cle_geojson": "CHE"
+    "cle_geojson": "CHE",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Suisse"
   },
   {
     "id": 760,
@@ -2220,7 +2730,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "SYP",
-    "cle_geojson": "SYR"
+    "cle_geojson": "SYR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Syrie"
   },
   {
     "id": 762,
@@ -2233,7 +2746,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TJS",
-    "cle_geojson": "TJK"
+    "cle_geojson": "TJK",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tadjikistan"
   },
   {
     "id": 764,
@@ -2246,7 +2762,10 @@
       "repere": "royaume de Sukhothaï"
     },
     "monnaie": "THB",
-    "cle_geojson": "THA"
+    "cle_geojson": "THA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tha%C3%AFlande"
   },
   {
     "id": 768,
@@ -2259,7 +2778,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "TGO"
+    "cle_geojson": "TGO",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Togo"
   },
   {
     "id": 776,
@@ -2272,7 +2794,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TOP",
-    "cle_geojson": "TON"
+    "cle_geojson": "TON",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tonga"
   },
   {
     "id": 780,
@@ -2285,7 +2810,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TTD",
-    "cle_geojson": "TTO"
+    "cle_geojson": "TTO",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Trinit%C3%A9-et-Tobago"
   },
   {
     "id": 784,
@@ -2298,7 +2826,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AED",
-    "cle_geojson": "ARE"
+    "cle_geojson": "ARE",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89mirats%20arabes%20unis"
   },
   {
     "id": 788,
@@ -2311,7 +2842,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TND",
-    "cle_geojson": "TUN"
+    "cle_geojson": "TUN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tunisie"
   },
   {
     "id": 792,
@@ -2324,7 +2858,10 @@
       "repere": "proclamation de la République"
     },
     "monnaie": "TRY",
-    "cle_geojson": "TUR"
+    "cle_geojson": "TUR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Turquie"
   },
   {
     "id": 795,
@@ -2337,7 +2874,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TMT",
-    "cle_geojson": "TKM"
+    "cle_geojson": "TKM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Turkm%C3%A9nistan"
   },
   {
     "id": 798,
@@ -2350,7 +2890,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "AUD",
-    "cle_geojson": "TUV"
+    "cle_geojson": "TUV",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tuvalu"
   },
   {
     "id": 800,
@@ -2363,7 +2906,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "UGX",
-    "cle_geojson": "UGA"
+    "cle_geojson": "UGA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Ouganda"
   },
   {
     "id": 804,
@@ -2376,7 +2922,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "UAH",
-    "cle_geojson": "UKR"
+    "cle_geojson": "UKR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Ukraine"
   },
   {
     "id": 807,
@@ -2389,7 +2938,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "MKD",
-    "cle_geojson": "MKD"
+    "cle_geojson": "MKD",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Mac%C3%A9doine%20du%20Nord"
   },
   {
     "id": 818,
@@ -2402,7 +2954,10 @@
       "repere": "indépendance"
     },
     "monnaie": "EGP",
-    "cle_geojson": "EGY"
+    "cle_geojson": "EGY",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89gypte"
   },
   {
     "id": 826,
@@ -2415,7 +2970,10 @@
       "repere": "Acte d’Union"
     },
     "monnaie": "GBP",
-    "cle_geojson": "GBR"
+    "cle_geojson": "GBR",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Royaume-Uni"
   },
   {
     "id": 834,
@@ -2428,7 +2986,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "TZS",
-    "cle_geojson": "TZA"
+    "cle_geojson": "TZA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Tanzanie"
   },
   {
     "id": 840,
@@ -2441,7 +3002,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "USD",
-    "cle_geojson": "USA"
+    "cle_geojson": "USA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20%C3%89tats-Unis"
   },
   {
     "id": 854,
@@ -2454,7 +3018,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "XOF",
-    "cle_geojson": "BFA"
+    "cle_geojson": "BFA",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Burkina%20Faso"
   },
   {
     "id": 858,
@@ -2467,7 +3034,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "UYU",
-    "cle_geojson": "URY"
+    "cle_geojson": "URY",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Uruguay"
   },
   {
     "id": 860,
@@ -2480,7 +3050,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "UZS",
-    "cle_geojson": "UZB"
+    "cle_geojson": "UZB",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Ouzb%C3%A9kistan"
   },
   {
     "id": 862,
@@ -2493,7 +3066,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "VES",
-    "cle_geojson": "VEN"
+    "cle_geojson": "VEN",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Venezuela"
   },
   {
     "id": 882,
@@ -2506,7 +3082,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "WST",
-    "cle_geojson": "WSM"
+    "cle_geojson": "WSM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Samoa"
   },
   {
     "id": 887,
@@ -2519,7 +3098,10 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "YER",
-    "cle_geojson": "YEM"
+    "cle_geojson": "YEM",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Y%C3%A9men"
   },
   {
     "id": 894,
@@ -2532,6 +3114,9 @@
       "repere": "indépendance ou État actuel"
     },
     "monnaie": "ZMW",
-    "cle_geojson": "ZMB"
+    "cle_geojson": "ZMB",
+    "explication_drapeau": "La symbolique détaillée de ce drapeau n’est pas suffisamment établie ici pour attribuer avec certitude une signification à chaque couleur ou motif. Il faut distinguer les éléments visibles du drapeau, son origine historique et les interprétations populaires, qui peuvent varier selon les sources. Cette entrée est volontairement prudente plutôt que d’inventer une explication.",
+    "certitude_symbolique": "à vérifier / symbolique non confirmée",
+    "source_drapeau": "https://en.wikipedia.org/w/index.php?search=Flag%20of%20Zambie"
   }
 ]
