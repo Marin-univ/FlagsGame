@@ -1,0 +1,2537 @@
+[
+  {
+    "id": 4,
+    "compteur": 1,
+    "nom_pays": "Afghanistan",
+    "url_drapeau": "https://flagcdn.com/af.svg",
+    "capitale": "Kaboul",
+    "date_creation": {
+      "annee": 1919,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AFN",
+    "cle_geojson": "AFG"
+  },
+  {
+    "id": 8,
+    "compteur": 2,
+    "nom_pays": "Albanie",
+    "url_drapeau": "https://flagcdn.com/al.svg",
+    "capitale": "Tirana",
+    "date_creation": {
+      "annee": 1912,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ALL",
+    "cle_geojson": "ALB"
+  },
+  {
+    "id": 12,
+    "compteur": 3,
+    "nom_pays": "Algérie",
+    "url_drapeau": "https://flagcdn.com/dz.svg",
+    "capitale": "Alger",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "DZD",
+    "cle_geojson": "DZA"
+  },
+  {
+    "id": 20,
+    "compteur": 4,
+    "nom_pays": "Andorre",
+    "url_drapeau": "https://flagcdn.com/ad.svg",
+    "capitale": "Andorre-la-Vieille",
+    "date_creation": {
+      "annee": 1278,
+      "repere": "paréage"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "AND"
+  },
+  {
+    "id": 24,
+    "compteur": 5,
+    "nom_pays": "Angola",
+    "url_drapeau": "https://flagcdn.com/ao.svg",
+    "capitale": "Luanda",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AOA",
+    "cle_geojson": "AGO"
+  },
+  {
+    "id": 28,
+    "compteur": 6,
+    "nom_pays": "Antigua-et-Barbuda",
+    "url_drapeau": "https://flagcdn.com/ag.svg",
+    "capitale": "Saint John’s",
+    "date_creation": {
+      "annee": 1981,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "ATG"
+  },
+  {
+    "id": 31,
+    "compteur": 7,
+    "nom_pays": "Azerbaïdjan",
+    "url_drapeau": "https://flagcdn.com/az.svg",
+    "capitale": "Bakou",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AZN",
+    "cle_geojson": "AZE"
+  },
+  {
+    "id": 32,
+    "compteur": 8,
+    "nom_pays": "Argentine",
+    "url_drapeau": "https://flagcdn.com/ar.svg",
+    "capitale": "Buenos Aires",
+    "date_creation": {
+      "annee": 1816,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ARS",
+    "cle_geojson": "ARG"
+  },
+  {
+    "id": 36,
+    "compteur": 9,
+    "nom_pays": "Australie",
+    "url_drapeau": "https://flagcdn.com/au.svg",
+    "capitale": "Canberra",
+    "date_creation": {
+      "annee": 1901,
+      "repere": "fédération"
+    },
+    "monnaie": "AUD",
+    "cle_geojson": "AUS"
+  },
+  {
+    "id": 40,
+    "compteur": 10,
+    "nom_pays": "Autriche",
+    "url_drapeau": "https://flagcdn.com/at.svg",
+    "capitale": "Vienne",
+    "date_creation": {
+      "annee": 1955,
+      "repere": "traité d’État"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "AUT"
+  },
+  {
+    "id": 44,
+    "compteur": 11,
+    "nom_pays": "Bahamas",
+    "url_drapeau": "https://flagcdn.com/bs.svg",
+    "capitale": "Nassau",
+    "date_creation": {
+      "annee": 1973,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BSD",
+    "cle_geojson": "BHS"
+  },
+  {
+    "id": 48,
+    "compteur": 12,
+    "nom_pays": "Bahreïn",
+    "url_drapeau": "https://flagcdn.com/bh.svg",
+    "capitale": "Manama",
+    "date_creation": {
+      "annee": 1971,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BHD",
+    "cle_geojson": "BHR"
+  },
+  {
+    "id": 50,
+    "compteur": 13,
+    "nom_pays": "Bangladesh",
+    "url_drapeau": "https://flagcdn.com/bd.svg",
+    "capitale": "Dacca",
+    "date_creation": {
+      "annee": 1971,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BDT",
+    "cle_geojson": "BGD"
+  },
+  {
+    "id": 51,
+    "compteur": 14,
+    "nom_pays": "Arménie",
+    "url_drapeau": "https://flagcdn.com/am.svg",
+    "capitale": "Erevan",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AMD",
+    "cle_geojson": "ARM"
+  },
+  {
+    "id": 52,
+    "compteur": 15,
+    "nom_pays": "Barbade",
+    "url_drapeau": "https://flagcdn.com/bb.svg",
+    "capitale": "Bridgetown",
+    "date_creation": {
+      "annee": 1966,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BBD",
+    "cle_geojson": "BRB"
+  },
+  {
+    "id": 56,
+    "compteur": 16,
+    "nom_pays": "Belgique",
+    "url_drapeau": "https://flagcdn.com/be.svg",
+    "capitale": "Bruxelles",
+    "date_creation": {
+      "annee": 1830,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "BEL"
+  },
+  {
+    "id": 64,
+    "compteur": 17,
+    "nom_pays": "Bhoutan",
+    "url_drapeau": "https://flagcdn.com/bt.svg",
+    "capitale": "Thimphou",
+    "date_creation": {
+      "annee": 1907,
+      "repere": "instauration de la monarchie"
+    },
+    "monnaie": "BTN",
+    "cle_geojson": "BTN"
+  },
+  {
+    "id": 68,
+    "compteur": 18,
+    "nom_pays": "Bolivie",
+    "url_drapeau": "https://flagcdn.com/bo.svg",
+    "capitale": "Sucre",
+    "date_creation": {
+      "annee": 1825,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BOB",
+    "cle_geojson": "BOL"
+  },
+  {
+    "id": 70,
+    "compteur": 19,
+    "nom_pays": "Bosnie-Herzégovine",
+    "url_drapeau": "https://flagcdn.com/ba.svg",
+    "capitale": "Sarajevo",
+    "date_creation": {
+      "annee": 1992,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BAM",
+    "cle_geojson": "BIH"
+  },
+  {
+    "id": 72,
+    "compteur": 20,
+    "nom_pays": "Botswana",
+    "url_drapeau": "https://flagcdn.com/bw.svg",
+    "capitale": "Gaborone",
+    "date_creation": {
+      "annee": 1966,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BWP",
+    "cle_geojson": "BWA"
+  },
+  {
+    "id": 76,
+    "compteur": 21,
+    "nom_pays": "Brésil",
+    "url_drapeau": "https://flagcdn.com/br.svg",
+    "capitale": "Brasilia",
+    "date_creation": {
+      "annee": 1822,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BRL",
+    "cle_geojson": "BRA"
+  },
+  {
+    "id": 84,
+    "compteur": 22,
+    "nom_pays": "Belize",
+    "url_drapeau": "https://flagcdn.com/bz.svg",
+    "capitale": "Belmopan",
+    "date_creation": {
+      "annee": 1981,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BZD",
+    "cle_geojson": "BLZ"
+  },
+  {
+    "id": 90,
+    "compteur": 23,
+    "nom_pays": "Îles Salomon",
+    "url_drapeau": "https://flagcdn.com/sb.svg",
+    "capitale": "Honiara",
+    "date_creation": {
+      "annee": 1978,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SBD",
+    "cle_geojson": "SLB"
+  },
+  {
+    "id": 96,
+    "compteur": 24,
+    "nom_pays": "Brunei",
+    "url_drapeau": "https://flagcdn.com/bn.svg",
+    "capitale": "Bandar Seri Begawan",
+    "date_creation": {
+      "annee": 1984,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BND",
+    "cle_geojson": "BRN"
+  },
+  {
+    "id": 100,
+    "compteur": 25,
+    "nom_pays": "Bulgarie",
+    "url_drapeau": "https://flagcdn.com/bg.svg",
+    "capitale": "Sofia",
+    "date_creation": {
+      "annee": 1908,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "BGR"
+  },
+  {
+    "id": 104,
+    "compteur": 26,
+    "nom_pays": "Birmanie",
+    "url_drapeau": "https://flagcdn.com/mm.svg",
+    "capitale": "Naypyidaw",
+    "date_creation": {
+      "annee": 1948,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MMK",
+    "cle_geojson": "MMR"
+  },
+  {
+    "id": 108,
+    "compteur": 27,
+    "nom_pays": "Burundi",
+    "url_drapeau": "https://flagcdn.com/bi.svg",
+    "capitale": "Gitega",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BIF",
+    "cle_geojson": "BDI"
+  },
+  {
+    "id": 112,
+    "compteur": 28,
+    "nom_pays": "Biélorussie",
+    "url_drapeau": "https://flagcdn.com/by.svg",
+    "capitale": "Minsk",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "BYN",
+    "cle_geojson": "BLR"
+  },
+  {
+    "id": 116,
+    "compteur": 29,
+    "nom_pays": "Cambodge",
+    "url_drapeau": "https://flagcdn.com/kh.svg",
+    "capitale": "Phnom Penh",
+    "date_creation": {
+      "annee": 1953,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KHR",
+    "cle_geojson": "KHM"
+  },
+  {
+    "id": 120,
+    "compteur": 30,
+    "nom_pays": "Cameroun",
+    "url_drapeau": "https://flagcdn.com/cm.svg",
+    "capitale": "Yaoundé",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "CMR"
+  },
+  {
+    "id": 124,
+    "compteur": 31,
+    "nom_pays": "Canada",
+    "url_drapeau": "https://flagcdn.com/ca.svg",
+    "capitale": "Ottawa",
+    "date_creation": {
+      "annee": 1867,
+      "repere": "Confédération"
+    },
+    "monnaie": "CAD",
+    "cle_geojson": "CAN"
+  },
+  {
+    "id": 132,
+    "compteur": 32,
+    "nom_pays": "Cap-Vert",
+    "url_drapeau": "https://flagcdn.com/cv.svg",
+    "capitale": "Praia",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CVE",
+    "cle_geojson": "CPV"
+  },
+  {
+    "id": 140,
+    "compteur": 33,
+    "nom_pays": "République centrafricaine",
+    "url_drapeau": "https://flagcdn.com/cf.svg",
+    "capitale": "Bangui",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "CAF"
+  },
+  {
+    "id": 144,
+    "compteur": 34,
+    "nom_pays": "Sri Lanka",
+    "url_drapeau": "https://flagcdn.com/lk.svg",
+    "capitale": "Sri Jayawardenepura Kotte",
+    "date_creation": {
+      "annee": 1948,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LKR",
+    "cle_geojson": "LKA"
+  },
+  {
+    "id": 148,
+    "compteur": 35,
+    "nom_pays": "Tchad",
+    "url_drapeau": "https://flagcdn.com/td.svg",
+    "capitale": "N’Djaména",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "TCD"
+  },
+  {
+    "id": 152,
+    "compteur": 36,
+    "nom_pays": "Chili",
+    "url_drapeau": "https://flagcdn.com/cl.svg",
+    "capitale": "Santiago",
+    "date_creation": {
+      "annee": 1818,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CLP",
+    "cle_geojson": "CHL"
+  },
+  {
+    "id": 156,
+    "compteur": 37,
+    "nom_pays": "Chine",
+    "url_drapeau": "https://flagcdn.com/cn.svg",
+    "capitale": "Pékin",
+    "date_creation": {
+      "annee": 1949,
+      "repere": "proclamation de la République populaire"
+    },
+    "monnaie": "CNY",
+    "cle_geojson": "CHN"
+  },
+  {
+    "id": 170,
+    "compteur": 38,
+    "nom_pays": "Colombie",
+    "url_drapeau": "https://flagcdn.com/co.svg",
+    "capitale": "Bogota",
+    "date_creation": {
+      "annee": 1810,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "COP",
+    "cle_geojson": "COL"
+  },
+  {
+    "id": 174,
+    "compteur": 39,
+    "nom_pays": "Comores",
+    "url_drapeau": "https://flagcdn.com/km.svg",
+    "capitale": "Moroni",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KMF",
+    "cle_geojson": "COM"
+  },
+  {
+    "id": 178,
+    "compteur": 40,
+    "nom_pays": "République du Congo",
+    "url_drapeau": "https://flagcdn.com/cg.svg",
+    "capitale": "Brazzaville",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "COG"
+  },
+  {
+    "id": 180,
+    "compteur": 41,
+    "nom_pays": "République démocratique du Congo",
+    "url_drapeau": "https://flagcdn.com/cd.svg",
+    "capitale": "Kinshasa",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CDF",
+    "cle_geojson": "COD"
+  },
+  {
+    "id": 188,
+    "compteur": 42,
+    "nom_pays": "Costa Rica",
+    "url_drapeau": "https://flagcdn.com/cr.svg",
+    "capitale": "San José",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CRC",
+    "cle_geojson": "CRI"
+  },
+  {
+    "id": 191,
+    "compteur": 43,
+    "nom_pays": "Croatie",
+    "url_drapeau": "https://flagcdn.com/hr.svg",
+    "capitale": "Zagreb",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "HRV"
+  },
+  {
+    "id": 192,
+    "compteur": 44,
+    "nom_pays": "Cuba",
+    "url_drapeau": "https://flagcdn.com/cu.svg",
+    "capitale": "La Havane",
+    "date_creation": {
+      "annee": 1902,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CUP",
+    "cle_geojson": "CUB"
+  },
+  {
+    "id": 196,
+    "compteur": 45,
+    "nom_pays": "Chypre",
+    "url_drapeau": "https://flagcdn.com/cy.svg",
+    "capitale": "Nicosie",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "CYP"
+  },
+  {
+    "id": 203,
+    "compteur": 46,
+    "nom_pays": "Tchéquie",
+    "url_drapeau": "https://flagcdn.com/cz.svg",
+    "capitale": "Prague",
+    "date_creation": {
+      "annee": 1993,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "CZK",
+    "cle_geojson": "CZE"
+  },
+  {
+    "id": 204,
+    "compteur": 47,
+    "nom_pays": "Bénin",
+    "url_drapeau": "https://flagcdn.com/bj.svg",
+    "capitale": "Porto-Novo",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "BEN"
+  },
+  {
+    "id": 208,
+    "compteur": 48,
+    "nom_pays": "Danemark",
+    "url_drapeau": "https://flagcdn.com/dk.svg",
+    "capitale": "Copenhague",
+    "date_creation": {
+      "annee": 965,
+      "repere": "unification (date approximative)"
+    },
+    "monnaie": "DKK",
+    "cle_geojson": "DNK"
+  },
+  {
+    "id": 212,
+    "compteur": 49,
+    "nom_pays": "Dominique",
+    "url_drapeau": "https://flagcdn.com/dm.svg",
+    "capitale": "Roseau",
+    "date_creation": {
+      "annee": 1978,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "DMA"
+  },
+  {
+    "id": 214,
+    "compteur": 50,
+    "nom_pays": "République dominicaine",
+    "url_drapeau": "https://flagcdn.com/do.svg",
+    "capitale": "Saint-Domingue",
+    "date_creation": {
+      "annee": 1844,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "DOP",
+    "cle_geojson": "DOM"
+  },
+  {
+    "id": 218,
+    "compteur": 51,
+    "nom_pays": "Équateur",
+    "url_drapeau": "https://flagcdn.com/ec.svg",
+    "capitale": "Quito",
+    "date_creation": {
+      "annee": 1830,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "ECU"
+  },
+  {
+    "id": 222,
+    "compteur": 52,
+    "nom_pays": "Salvador",
+    "url_drapeau": "https://flagcdn.com/sv.svg",
+    "capitale": "San Salvador",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "SLV"
+  },
+  {
+    "id": 226,
+    "compteur": 53,
+    "nom_pays": "Guinée équatoriale",
+    "url_drapeau": "https://flagcdn.com/gq.svg",
+    "capitale": "Ciudad de la Paz",
+    "date_creation": {
+      "annee": 1968,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "GNQ"
+  },
+  {
+    "id": 231,
+    "compteur": 54,
+    "nom_pays": "Éthiopie",
+    "url_drapeau": "https://flagcdn.com/et.svg",
+    "capitale": "Addis-Abeba",
+    "date_creation": {
+      "annee": 1270,
+      "repere": "dynastie salomonide"
+    },
+    "monnaie": "ETB",
+    "cle_geojson": "ETH"
+  },
+  {
+    "id": 232,
+    "compteur": 55,
+    "nom_pays": "Érythrée",
+    "url_drapeau": "https://flagcdn.com/er.svg",
+    "capitale": "Asmara",
+    "date_creation": {
+      "annee": 1993,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ERN",
+    "cle_geojson": "ERI"
+  },
+  {
+    "id": 233,
+    "compteur": 56,
+    "nom_pays": "Estonie",
+    "url_drapeau": "https://flagcdn.com/ee.svg",
+    "capitale": "Tallinn",
+    "date_creation": {
+      "annee": 1918,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "EST"
+  },
+  {
+    "id": 242,
+    "compteur": 57,
+    "nom_pays": "Fidji",
+    "url_drapeau": "https://flagcdn.com/fj.svg",
+    "capitale": "Suva",
+    "date_creation": {
+      "annee": 1970,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "FJD",
+    "cle_geojson": "FJI"
+  },
+  {
+    "id": 246,
+    "compteur": 58,
+    "nom_pays": "Finlande",
+    "url_drapeau": "https://flagcdn.com/fi.svg",
+    "capitale": "Helsinki",
+    "date_creation": {
+      "annee": 1917,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "FIN"
+  },
+  {
+    "id": 250,
+    "compteur": 59,
+    "nom_pays": "France",
+    "url_drapeau": "https://flagcdn.com/fr.svg",
+    "capitale": "Paris",
+    "date_creation": {
+      "annee": 843,
+      "repere": "traité de Verdun"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "FRA"
+  },
+  {
+    "id": 262,
+    "compteur": 60,
+    "nom_pays": "Djibouti",
+    "url_drapeau": "https://flagcdn.com/dj.svg",
+    "capitale": "Djibouti",
+    "date_creation": {
+      "annee": 1977,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "DJF",
+    "cle_geojson": "DJI"
+  },
+  {
+    "id": 266,
+    "compteur": 61,
+    "nom_pays": "Gabon",
+    "url_drapeau": "https://flagcdn.com/ga.svg",
+    "capitale": "Libreville",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XAF",
+    "cle_geojson": "GAB"
+  },
+  {
+    "id": 268,
+    "compteur": 62,
+    "nom_pays": "Géorgie",
+    "url_drapeau": "https://flagcdn.com/ge.svg",
+    "capitale": "Tbilissi",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GEL",
+    "cle_geojson": "GEO"
+  },
+  {
+    "id": 270,
+    "compteur": 63,
+    "nom_pays": "Gambie",
+    "url_drapeau": "https://flagcdn.com/gm.svg",
+    "capitale": "Banjul",
+    "date_creation": {
+      "annee": 1965,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GMD",
+    "cle_geojson": "GMB"
+  },
+  {
+    "id": 275,
+    "compteur": 64,
+    "nom_pays": "Palestine",
+    "url_drapeau": "https://flagcdn.com/ps.svg",
+    "capitale": "Jérusalem-Est",
+    "date_creation": {
+      "annee": 1988,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ILS",
+    "cle_geojson": "PSE"
+  },
+  {
+    "id": 276,
+    "compteur": 65,
+    "nom_pays": "Allemagne",
+    "url_drapeau": "https://flagcdn.com/de.svg",
+    "capitale": "Berlin",
+    "date_creation": {
+      "annee": 1949,
+      "repere": "fondation de la République fédérale"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "DEU"
+  },
+  {
+    "id": 288,
+    "compteur": 66,
+    "nom_pays": "Ghana",
+    "url_drapeau": "https://flagcdn.com/gh.svg",
+    "capitale": "Accra",
+    "date_creation": {
+      "annee": 1957,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GHS",
+    "cle_geojson": "GHA"
+  },
+  {
+    "id": 296,
+    "compteur": 67,
+    "nom_pays": "Kiribati",
+    "url_drapeau": "https://flagcdn.com/ki.svg",
+    "capitale": "Tarawa-Sud",
+    "date_creation": {
+      "annee": 1979,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AUD",
+    "cle_geojson": "KIR"
+  },
+  {
+    "id": 300,
+    "compteur": 68,
+    "nom_pays": "Grèce",
+    "url_drapeau": "https://flagcdn.com/gr.svg",
+    "capitale": "Athènes",
+    "date_creation": {
+      "annee": 1830,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "GRC"
+  },
+  {
+    "id": 308,
+    "compteur": 69,
+    "nom_pays": "Grenade",
+    "url_drapeau": "https://flagcdn.com/gd.svg",
+    "capitale": "Saint-Georges",
+    "date_creation": {
+      "annee": 1974,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "GRD"
+  },
+  {
+    "id": 320,
+    "compteur": 70,
+    "nom_pays": "Guatemala",
+    "url_drapeau": "https://flagcdn.com/gt.svg",
+    "capitale": "Guatemala",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GTQ",
+    "cle_geojson": "GTM"
+  },
+  {
+    "id": 324,
+    "compteur": 71,
+    "nom_pays": "Guinée",
+    "url_drapeau": "https://flagcdn.com/gn.svg",
+    "capitale": "Conakry",
+    "date_creation": {
+      "annee": 1958,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GNF",
+    "cle_geojson": "GIN"
+  },
+  {
+    "id": 328,
+    "compteur": 72,
+    "nom_pays": "Guyana",
+    "url_drapeau": "https://flagcdn.com/gy.svg",
+    "capitale": "Georgetown",
+    "date_creation": {
+      "annee": 1966,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "GYD",
+    "cle_geojson": "GUY"
+  },
+  {
+    "id": 332,
+    "compteur": 73,
+    "nom_pays": "Haïti",
+    "url_drapeau": "https://flagcdn.com/ht.svg",
+    "capitale": "Port-au-Prince",
+    "date_creation": {
+      "annee": 1804,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "HTG",
+    "cle_geojson": "HTI"
+  },
+  {
+    "id": 336,
+    "compteur": 74,
+    "nom_pays": "Vatican",
+    "url_drapeau": "https://flagcdn.com/va.svg",
+    "capitale": "Cité du Vatican",
+    "date_creation": {
+      "annee": 1929,
+      "repere": "accords du Latran"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "VAT"
+  },
+  {
+    "id": 340,
+    "compteur": 75,
+    "nom_pays": "Honduras",
+    "url_drapeau": "https://flagcdn.com/hn.svg",
+    "capitale": "Tegucigalpa",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "HNL",
+    "cle_geojson": "HND"
+  },
+  {
+    "id": 348,
+    "compteur": 76,
+    "nom_pays": "Hongrie",
+    "url_drapeau": "https://flagcdn.com/hu.svg",
+    "capitale": "Budapest",
+    "date_creation": {
+      "annee": 1000,
+      "repere": "fondation du royaume"
+    },
+    "monnaie": "HUF",
+    "cle_geojson": "HUN"
+  },
+  {
+    "id": 352,
+    "compteur": 77,
+    "nom_pays": "Islande",
+    "url_drapeau": "https://flagcdn.com/is.svg",
+    "capitale": "Reykjavik",
+    "date_creation": {
+      "annee": 1944,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ISK",
+    "cle_geojson": "ISL"
+  },
+  {
+    "id": 356,
+    "compteur": 78,
+    "nom_pays": "Inde",
+    "url_drapeau": "https://flagcdn.com/in.svg",
+    "capitale": "New Delhi",
+    "date_creation": {
+      "annee": 1947,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "INR",
+    "cle_geojson": "IND"
+  },
+  {
+    "id": 360,
+    "compteur": 79,
+    "nom_pays": "Indonésie",
+    "url_drapeau": "https://flagcdn.com/id.svg",
+    "capitale": "Jakarta",
+    "date_creation": {
+      "annee": 1945,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "IDR",
+    "cle_geojson": "IDN"
+  },
+  {
+    "id": 364,
+    "compteur": 80,
+    "nom_pays": "Iran",
+    "url_drapeau": "https://flagcdn.com/ir.svg",
+    "capitale": "Téhéran",
+    "date_creation": {
+      "annee": 1979,
+      "repere": "République islamique"
+    },
+    "monnaie": "IRR",
+    "cle_geojson": "IRN"
+  },
+  {
+    "id": 368,
+    "compteur": 81,
+    "nom_pays": "Irak",
+    "url_drapeau": "https://flagcdn.com/iq.svg",
+    "capitale": "Bagdad",
+    "date_creation": {
+      "annee": 1932,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "IQD",
+    "cle_geojson": "IRQ"
+  },
+  {
+    "id": 372,
+    "compteur": 82,
+    "nom_pays": "Irlande",
+    "url_drapeau": "https://flagcdn.com/ie.svg",
+    "capitale": "Dublin",
+    "date_creation": {
+      "annee": 1922,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "IRL"
+  },
+  {
+    "id": 376,
+    "compteur": 83,
+    "nom_pays": "Israël",
+    "url_drapeau": "https://flagcdn.com/il.svg",
+    "capitale": "Jérusalem",
+    "date_creation": {
+      "annee": 1948,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ILS",
+    "cle_geojson": "ISR"
+  },
+  {
+    "id": 380,
+    "compteur": 84,
+    "nom_pays": "Italie",
+    "url_drapeau": "https://flagcdn.com/it.svg",
+    "capitale": "Rome",
+    "date_creation": {
+      "annee": 1861,
+      "repere": "unification"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "ITA"
+  },
+  {
+    "id": 384,
+    "compteur": 85,
+    "nom_pays": "Côte d’Ivoire",
+    "url_drapeau": "https://flagcdn.com/ci.svg",
+    "capitale": "Yamoussoukro",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "CIV"
+  },
+  {
+    "id": 388,
+    "compteur": 86,
+    "nom_pays": "Jamaïque",
+    "url_drapeau": "https://flagcdn.com/jm.svg",
+    "capitale": "Kingston",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "JMD",
+    "cle_geojson": "JAM"
+  },
+  {
+    "id": 392,
+    "compteur": 87,
+    "nom_pays": "Japon",
+    "url_drapeau": "https://flagcdn.com/jp.svg",
+    "capitale": "Tokyo",
+    "date_creation": {
+      "annee": -660,
+      "repere": "fondation traditionnelle"
+    },
+    "monnaie": "JPY",
+    "cle_geojson": "JPN"
+  },
+  {
+    "id": 398,
+    "compteur": 88,
+    "nom_pays": "Kazakhstan",
+    "url_drapeau": "https://flagcdn.com/kz.svg",
+    "capitale": "Astana",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KZT",
+    "cle_geojson": "KAZ"
+  },
+  {
+    "id": 400,
+    "compteur": 89,
+    "nom_pays": "Jordanie",
+    "url_drapeau": "https://flagcdn.com/jo.svg",
+    "capitale": "Amman",
+    "date_creation": {
+      "annee": 1946,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "JOD",
+    "cle_geojson": "JOR"
+  },
+  {
+    "id": 404,
+    "compteur": 90,
+    "nom_pays": "Kenya",
+    "url_drapeau": "https://flagcdn.com/ke.svg",
+    "capitale": "Nairobi",
+    "date_creation": {
+      "annee": 1963,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KES",
+    "cle_geojson": "KEN"
+  },
+  {
+    "id": 408,
+    "compteur": 91,
+    "nom_pays": "Corée du Nord",
+    "url_drapeau": "https://flagcdn.com/kp.svg",
+    "capitale": "Pyongyang",
+    "date_creation": {
+      "annee": 1948,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KPW",
+    "cle_geojson": "PRK"
+  },
+  {
+    "id": 410,
+    "compteur": 92,
+    "nom_pays": "Corée du Sud",
+    "url_drapeau": "https://flagcdn.com/kr.svg",
+    "capitale": "Séoul",
+    "date_creation": {
+      "annee": 1948,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KRW",
+    "cle_geojson": "KOR"
+  },
+  {
+    "id": 414,
+    "compteur": 93,
+    "nom_pays": "Koweït",
+    "url_drapeau": "https://flagcdn.com/kw.svg",
+    "capitale": "Koweït",
+    "date_creation": {
+      "annee": 1961,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KWD",
+    "cle_geojson": "KWT"
+  },
+  {
+    "id": 417,
+    "compteur": 94,
+    "nom_pays": "Kirghizistan",
+    "url_drapeau": "https://flagcdn.com/kg.svg",
+    "capitale": "Bichkek",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "KGS",
+    "cle_geojson": "KGZ"
+  },
+  {
+    "id": 418,
+    "compteur": 95,
+    "nom_pays": "Laos",
+    "url_drapeau": "https://flagcdn.com/la.svg",
+    "capitale": "Vientiane",
+    "date_creation": {
+      "annee": 1953,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LAK",
+    "cle_geojson": "LAO"
+  },
+  {
+    "id": 422,
+    "compteur": 96,
+    "nom_pays": "Liban",
+    "url_drapeau": "https://flagcdn.com/lb.svg",
+    "capitale": "Beyrouth",
+    "date_creation": {
+      "annee": 1943,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LBP",
+    "cle_geojson": "LBN"
+  },
+  {
+    "id": 426,
+    "compteur": 97,
+    "nom_pays": "Lesotho",
+    "url_drapeau": "https://flagcdn.com/ls.svg",
+    "capitale": "Maseru",
+    "date_creation": {
+      "annee": 1966,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LSL",
+    "cle_geojson": "LSO"
+  },
+  {
+    "id": 428,
+    "compteur": 98,
+    "nom_pays": "Lettonie",
+    "url_drapeau": "https://flagcdn.com/lv.svg",
+    "capitale": "Riga",
+    "date_creation": {
+      "annee": 1918,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "LVA"
+  },
+  {
+    "id": 430,
+    "compteur": 99,
+    "nom_pays": "Liberia",
+    "url_drapeau": "https://flagcdn.com/lr.svg",
+    "capitale": "Monrovia",
+    "date_creation": {
+      "annee": 1847,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LRD",
+    "cle_geojson": "LBR"
+  },
+  {
+    "id": 434,
+    "compteur": 100,
+    "nom_pays": "Libye",
+    "url_drapeau": "https://flagcdn.com/ly.svg",
+    "capitale": "Tripoli",
+    "date_creation": {
+      "annee": 1951,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "LYD",
+    "cle_geojson": "LBY"
+  },
+  {
+    "id": 438,
+    "compteur": 101,
+    "nom_pays": "Liechtenstein",
+    "url_drapeau": "https://flagcdn.com/li.svg",
+    "capitale": "Vaduz",
+    "date_creation": {
+      "annee": 1806,
+      "repere": "souveraineté"
+    },
+    "monnaie": "CHF",
+    "cle_geojson": "LIE"
+  },
+  {
+    "id": 440,
+    "compteur": 102,
+    "nom_pays": "Lituanie",
+    "url_drapeau": "https://flagcdn.com/lt.svg",
+    "capitale": "Vilnius",
+    "date_creation": {
+      "annee": 1918,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "LTU"
+  },
+  {
+    "id": 442,
+    "compteur": 103,
+    "nom_pays": "Luxembourg",
+    "url_drapeau": "https://flagcdn.com/lu.svg",
+    "capitale": "Luxembourg",
+    "date_creation": {
+      "annee": 1839,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "LUX"
+  },
+  {
+    "id": 450,
+    "compteur": 104,
+    "nom_pays": "Madagascar",
+    "url_drapeau": "https://flagcdn.com/mg.svg",
+    "capitale": "Antananarivo",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MGA",
+    "cle_geojson": "MDG"
+  },
+  {
+    "id": 454,
+    "compteur": 105,
+    "nom_pays": "Malawi",
+    "url_drapeau": "https://flagcdn.com/mw.svg",
+    "capitale": "Lilongwe",
+    "date_creation": {
+      "annee": 1964,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MWK",
+    "cle_geojson": "MWI"
+  },
+  {
+    "id": 458,
+    "compteur": 106,
+    "nom_pays": "Malaisie",
+    "url_drapeau": "https://flagcdn.com/my.svg",
+    "capitale": "Kuala Lumpur",
+    "date_creation": {
+      "annee": 1963,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MYR",
+    "cle_geojson": "MYS"
+  },
+  {
+    "id": 462,
+    "compteur": 107,
+    "nom_pays": "Maldives",
+    "url_drapeau": "https://flagcdn.com/mv.svg",
+    "capitale": "Malé",
+    "date_creation": {
+      "annee": 1965,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MVR",
+    "cle_geojson": "MDV"
+  },
+  {
+    "id": 466,
+    "compteur": 108,
+    "nom_pays": "Mali",
+    "url_drapeau": "https://flagcdn.com/ml.svg",
+    "capitale": "Bamako",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "MLI"
+  },
+  {
+    "id": 470,
+    "compteur": 109,
+    "nom_pays": "Malte",
+    "url_drapeau": "https://flagcdn.com/mt.svg",
+    "capitale": "La Valette",
+    "date_creation": {
+      "annee": 1964,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "MLT"
+  },
+  {
+    "id": 478,
+    "compteur": 110,
+    "nom_pays": "Mauritanie",
+    "url_drapeau": "https://flagcdn.com/mr.svg",
+    "capitale": "Nouakchott",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MRU",
+    "cle_geojson": "MRT"
+  },
+  {
+    "id": 480,
+    "compteur": 111,
+    "nom_pays": "Maurice",
+    "url_drapeau": "https://flagcdn.com/mu.svg",
+    "capitale": "Port-Louis",
+    "date_creation": {
+      "annee": 1968,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MUR",
+    "cle_geojson": "MUS"
+  },
+  {
+    "id": 484,
+    "compteur": 112,
+    "nom_pays": "Mexique",
+    "url_drapeau": "https://flagcdn.com/mx.svg",
+    "capitale": "Mexico",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MXN",
+    "cle_geojson": "MEX"
+  },
+  {
+    "id": 492,
+    "compteur": 113,
+    "nom_pays": "Monaco",
+    "url_drapeau": "https://flagcdn.com/mc.svg",
+    "capitale": "Monaco",
+    "date_creation": {
+      "annee": 1997,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "MCO"
+  },
+  {
+    "id": 496,
+    "compteur": 114,
+    "nom_pays": "Mongolie",
+    "url_drapeau": "https://flagcdn.com/mn.svg",
+    "capitale": "Oulan-Bator",
+    "date_creation": {
+      "annee": 1911,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MNT",
+    "cle_geojson": "MNG"
+  },
+  {
+    "id": 498,
+    "compteur": 115,
+    "nom_pays": "Moldavie",
+    "url_drapeau": "https://flagcdn.com/md.svg",
+    "capitale": "Chisinau",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MDL",
+    "cle_geojson": "MDA"
+  },
+  {
+    "id": 499,
+    "compteur": 116,
+    "nom_pays": "Monténégro",
+    "url_drapeau": "https://flagcdn.com/me.svg",
+    "capitale": "Podgorica",
+    "date_creation": {
+      "annee": 2006,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "MNE"
+  },
+  {
+    "id": 504,
+    "compteur": 117,
+    "nom_pays": "Maroc",
+    "url_drapeau": "https://flagcdn.com/ma.svg",
+    "capitale": "Rabat",
+    "date_creation": {
+      "annee": 1956,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MAD",
+    "cle_geojson": "MAR"
+  },
+  {
+    "id": 508,
+    "compteur": 118,
+    "nom_pays": "Mozambique",
+    "url_drapeau": "https://flagcdn.com/mz.svg",
+    "capitale": "Maputo",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MZN",
+    "cle_geojson": "MOZ"
+  },
+  {
+    "id": 512,
+    "compteur": 119,
+    "nom_pays": "Oman",
+    "url_drapeau": "https://flagcdn.com/om.svg",
+    "capitale": "Mascate",
+    "date_creation": {
+      "annee": 1650,
+      "repere": "expulsion des Portugais"
+    },
+    "monnaie": "OMR",
+    "cle_geojson": "OMN"
+  },
+  {
+    "id": 516,
+    "compteur": 120,
+    "nom_pays": "Namibie",
+    "url_drapeau": "https://flagcdn.com/na.svg",
+    "capitale": "Windhoek",
+    "date_creation": {
+      "annee": 1990,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "NAD",
+    "cle_geojson": "NAM"
+  },
+  {
+    "id": 520,
+    "compteur": 121,
+    "nom_pays": "Nauru",
+    "url_drapeau": "https://flagcdn.com/nr.svg",
+    "capitale": "Yaren",
+    "date_creation": {
+      "annee": 1968,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AUD",
+    "cle_geojson": "NRU"
+  },
+  {
+    "id": 524,
+    "compteur": 122,
+    "nom_pays": "Népal",
+    "url_drapeau": "https://flagcdn.com/np.svg",
+    "capitale": "Katmandou",
+    "date_creation": {
+      "annee": 1768,
+      "repere": "unification"
+    },
+    "monnaie": "NPR",
+    "cle_geojson": "NPL"
+  },
+  {
+    "id": 528,
+    "compteur": 123,
+    "nom_pays": "Pays-Bas",
+    "url_drapeau": "https://flagcdn.com/nl.svg",
+    "capitale": "Amsterdam",
+    "date_creation": {
+      "annee": 1581,
+      "repere": "acte d’abjuration"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "NLD"
+  },
+  {
+    "id": 548,
+    "compteur": 124,
+    "nom_pays": "Vanuatu",
+    "url_drapeau": "https://flagcdn.com/vu.svg",
+    "capitale": "Port-Vila",
+    "date_creation": {
+      "annee": 1980,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "VUV",
+    "cle_geojson": "VUT"
+  },
+  {
+    "id": 554,
+    "compteur": 125,
+    "nom_pays": "Nouvelle-Zélande",
+    "url_drapeau": "https://flagcdn.com/nz.svg",
+    "capitale": "Wellington",
+    "date_creation": {
+      "annee": 1907,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "NZD",
+    "cle_geojson": "NZL"
+  },
+  {
+    "id": 558,
+    "compteur": 126,
+    "nom_pays": "Nicaragua",
+    "url_drapeau": "https://flagcdn.com/ni.svg",
+    "capitale": "Managua",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "NIO",
+    "cle_geojson": "NIC"
+  },
+  {
+    "id": 562,
+    "compteur": 127,
+    "nom_pays": "Niger",
+    "url_drapeau": "https://flagcdn.com/ne.svg",
+    "capitale": "Niamey",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "NER"
+  },
+  {
+    "id": 566,
+    "compteur": 128,
+    "nom_pays": "Nigeria",
+    "url_drapeau": "https://flagcdn.com/ng.svg",
+    "capitale": "Abuja",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "NGN",
+    "cle_geojson": "NGA"
+  },
+  {
+    "id": 578,
+    "compteur": 129,
+    "nom_pays": "Norvège",
+    "url_drapeau": "https://flagcdn.com/no.svg",
+    "capitale": "Oslo",
+    "date_creation": {
+      "annee": 1905,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "NOK",
+    "cle_geojson": "NOR"
+  },
+  {
+    "id": 583,
+    "compteur": 130,
+    "nom_pays": "Micronésie",
+    "url_drapeau": "https://flagcdn.com/fm.svg",
+    "capitale": "Palikir",
+    "date_creation": {
+      "annee": 1986,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "FSM"
+  },
+  {
+    "id": 584,
+    "compteur": 131,
+    "nom_pays": "Îles Marshall",
+    "url_drapeau": "https://flagcdn.com/mh.svg",
+    "capitale": "Majuro",
+    "date_creation": {
+      "annee": 1986,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "MHL"
+  },
+  {
+    "id": 585,
+    "compteur": 132,
+    "nom_pays": "Palaos",
+    "url_drapeau": "https://flagcdn.com/pw.svg",
+    "capitale": "Ngerulmud",
+    "date_creation": {
+      "annee": 1994,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "PLW"
+  },
+  {
+    "id": 586,
+    "compteur": 133,
+    "nom_pays": "Pakistan",
+    "url_drapeau": "https://flagcdn.com/pk.svg",
+    "capitale": "Islamabad",
+    "date_creation": {
+      "annee": 1947,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PKR",
+    "cle_geojson": "PAK"
+  },
+  {
+    "id": 591,
+    "compteur": 134,
+    "nom_pays": "Panama",
+    "url_drapeau": "https://flagcdn.com/pa.svg",
+    "capitale": "Panama",
+    "date_creation": {
+      "annee": 1903,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PAB",
+    "cle_geojson": "PAN"
+  },
+  {
+    "id": 598,
+    "compteur": 135,
+    "nom_pays": "Papouasie-Nouvelle-Guinée",
+    "url_drapeau": "https://flagcdn.com/pg.svg",
+    "capitale": "Port Moresby",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PGK",
+    "cle_geojson": "PNG"
+  },
+  {
+    "id": 600,
+    "compteur": 136,
+    "nom_pays": "Paraguay",
+    "url_drapeau": "https://flagcdn.com/py.svg",
+    "capitale": "Asuncion",
+    "date_creation": {
+      "annee": 1811,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PYG",
+    "cle_geojson": "PRY"
+  },
+  {
+    "id": 604,
+    "compteur": 137,
+    "nom_pays": "Pérou",
+    "url_drapeau": "https://flagcdn.com/pe.svg",
+    "capitale": "Lima",
+    "date_creation": {
+      "annee": 1821,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PEN",
+    "cle_geojson": "PER"
+  },
+  {
+    "id": 608,
+    "compteur": 138,
+    "nom_pays": "Philippines",
+    "url_drapeau": "https://flagcdn.com/ph.svg",
+    "capitale": "Manille",
+    "date_creation": {
+      "annee": 1946,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PHP",
+    "cle_geojson": "PHL"
+  },
+  {
+    "id": 616,
+    "compteur": 139,
+    "nom_pays": "Pologne",
+    "url_drapeau": "https://flagcdn.com/pl.svg",
+    "capitale": "Varsovie",
+    "date_creation": {
+      "annee": 1918,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "PLN",
+    "cle_geojson": "POL"
+  },
+  {
+    "id": 620,
+    "compteur": 140,
+    "nom_pays": "Portugal",
+    "url_drapeau": "https://flagcdn.com/pt.svg",
+    "capitale": "Lisbonne",
+    "date_creation": {
+      "annee": 1143,
+      "repere": "reconnaissance du royaume"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "PRT"
+  },
+  {
+    "id": 624,
+    "compteur": 141,
+    "nom_pays": "Guinée-Bissau",
+    "url_drapeau": "https://flagcdn.com/gw.svg",
+    "capitale": "Bissau",
+    "date_creation": {
+      "annee": 1973,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "GNB"
+  },
+  {
+    "id": 626,
+    "compteur": 142,
+    "nom_pays": "Timor oriental",
+    "url_drapeau": "https://flagcdn.com/tl.svg",
+    "capitale": "Dili",
+    "date_creation": {
+      "annee": 2002,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "TLS"
+  },
+  {
+    "id": 634,
+    "compteur": 143,
+    "nom_pays": "Qatar",
+    "url_drapeau": "https://flagcdn.com/qa.svg",
+    "capitale": "Doha",
+    "date_creation": {
+      "annee": 1971,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "QAR",
+    "cle_geojson": "QAT"
+  },
+  {
+    "id": 642,
+    "compteur": 144,
+    "nom_pays": "Roumanie",
+    "url_drapeau": "https://flagcdn.com/ro.svg",
+    "capitale": "Bucarest",
+    "date_creation": {
+      "annee": 1877,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "RON",
+    "cle_geojson": "ROU"
+  },
+  {
+    "id": 643,
+    "compteur": 145,
+    "nom_pays": "Russie",
+    "url_drapeau": "https://flagcdn.com/ru.svg",
+    "capitale": "Moscou",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "Fédération de Russie"
+    },
+    "monnaie": "RUB",
+    "cle_geojson": "RUS"
+  },
+  {
+    "id": 646,
+    "compteur": 146,
+    "nom_pays": "Rwanda",
+    "url_drapeau": "https://flagcdn.com/rw.svg",
+    "capitale": "Kigali",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "RWF",
+    "cle_geojson": "RWA"
+  },
+  {
+    "id": 659,
+    "compteur": 147,
+    "nom_pays": "Saint-Christophe-et-Niévès",
+    "url_drapeau": "https://flagcdn.com/kn.svg",
+    "capitale": "Basseterre",
+    "date_creation": {
+      "annee": 1983,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "KNA"
+  },
+  {
+    "id": 662,
+    "compteur": 148,
+    "nom_pays": "Sainte-Lucie",
+    "url_drapeau": "https://flagcdn.com/lc.svg",
+    "capitale": "Castries",
+    "date_creation": {
+      "annee": 1979,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "LCA"
+  },
+  {
+    "id": 670,
+    "compteur": 149,
+    "nom_pays": "Saint-Vincent-et-les-Grenadines",
+    "url_drapeau": "https://flagcdn.com/vc.svg",
+    "capitale": "Kingstown",
+    "date_creation": {
+      "annee": 1979,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XCD",
+    "cle_geojson": "VCT"
+  },
+  {
+    "id": 674,
+    "compteur": 150,
+    "nom_pays": "Saint-Marin",
+    "url_drapeau": "https://flagcdn.com/sm.svg",
+    "capitale": "Saint-Marin",
+    "date_creation": {
+      "annee": 301,
+      "repere": "fondation traditionnelle"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "SMR"
+  },
+  {
+    "id": 678,
+    "compteur": 151,
+    "nom_pays": "Sao Tomé-et-Principe",
+    "url_drapeau": "https://flagcdn.com/st.svg",
+    "capitale": "São Tomé",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "STN",
+    "cle_geojson": "STP"
+  },
+  {
+    "id": 682,
+    "compteur": 152,
+    "nom_pays": "Arabie saoudite",
+    "url_drapeau": "https://flagcdn.com/sa.svg",
+    "capitale": "Riyad",
+    "date_creation": {
+      "annee": 1932,
+      "repere": "fondation du royaume"
+    },
+    "monnaie": "SAR",
+    "cle_geojson": "SAU"
+  },
+  {
+    "id": 686,
+    "compteur": 153,
+    "nom_pays": "Sénégal",
+    "url_drapeau": "https://flagcdn.com/sn.svg",
+    "capitale": "Dakar",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "SEN"
+  },
+  {
+    "id": 688,
+    "compteur": 154,
+    "nom_pays": "Serbie",
+    "url_drapeau": "https://flagcdn.com/rs.svg",
+    "capitale": "Belgrade",
+    "date_creation": {
+      "annee": 2006,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "RSD",
+    "cle_geojson": "SRB"
+  },
+  {
+    "id": 690,
+    "compteur": 155,
+    "nom_pays": "Seychelles",
+    "url_drapeau": "https://flagcdn.com/sc.svg",
+    "capitale": "Victoria",
+    "date_creation": {
+      "annee": 1976,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SCR",
+    "cle_geojson": "SYC"
+  },
+  {
+    "id": 694,
+    "compteur": 156,
+    "nom_pays": "Sierra Leone",
+    "url_drapeau": "https://flagcdn.com/sl.svg",
+    "capitale": "Freetown",
+    "date_creation": {
+      "annee": 1961,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SLE",
+    "cle_geojson": "SLE"
+  },
+  {
+    "id": 702,
+    "compteur": 157,
+    "nom_pays": "Singapour",
+    "url_drapeau": "https://flagcdn.com/sg.svg",
+    "capitale": "Singapour",
+    "date_creation": {
+      "annee": 1965,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SGD",
+    "cle_geojson": "SGP"
+  },
+  {
+    "id": 703,
+    "compteur": 158,
+    "nom_pays": "Slovaquie",
+    "url_drapeau": "https://flagcdn.com/sk.svg",
+    "capitale": "Bratislava",
+    "date_creation": {
+      "annee": 1993,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "SVK"
+  },
+  {
+    "id": 704,
+    "compteur": 159,
+    "nom_pays": "Viêt Nam",
+    "url_drapeau": "https://flagcdn.com/vn.svg",
+    "capitale": "Hanoï",
+    "date_creation": {
+      "annee": 1945,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "VND",
+    "cle_geojson": "VNM"
+  },
+  {
+    "id": 705,
+    "compteur": 160,
+    "nom_pays": "Slovénie",
+    "url_drapeau": "https://flagcdn.com/si.svg",
+    "capitale": "Ljubljana",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "SVN"
+  },
+  {
+    "id": 706,
+    "compteur": 161,
+    "nom_pays": "Somalie",
+    "url_drapeau": "https://flagcdn.com/so.svg",
+    "capitale": "Mogadiscio",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SOS",
+    "cle_geojson": "SOM"
+  },
+  {
+    "id": 710,
+    "compteur": 162,
+    "nom_pays": "Afrique du Sud",
+    "url_drapeau": "https://flagcdn.com/za.svg",
+    "capitale": "Pretoria",
+    "date_creation": {
+      "annee": 1910,
+      "repere": "Union d’Afrique du Sud"
+    },
+    "monnaie": "ZAR",
+    "cle_geojson": "ZAF"
+  },
+  {
+    "id": 716,
+    "compteur": 163,
+    "nom_pays": "Zimbabwe",
+    "url_drapeau": "https://flagcdn.com/zw.svg",
+    "capitale": "Harare",
+    "date_creation": {
+      "annee": 1980,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ZWG",
+    "cle_geojson": "ZWE"
+  },
+  {
+    "id": 724,
+    "compteur": 164,
+    "nom_pays": "Espagne",
+    "url_drapeau": "https://flagcdn.com/es.svg",
+    "capitale": "Madrid",
+    "date_creation": {
+      "annee": 1479,
+      "repere": "union des couronnes"
+    },
+    "monnaie": "EUR",
+    "cle_geojson": "ESP"
+  },
+  {
+    "id": 728,
+    "compteur": 165,
+    "nom_pays": "Soudan du Sud",
+    "url_drapeau": "https://flagcdn.com/ss.svg",
+    "capitale": "Djouba",
+    "date_creation": {
+      "annee": 2011,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SSP",
+    "cle_geojson": "SSD"
+  },
+  {
+    "id": 729,
+    "compteur": 166,
+    "nom_pays": "Soudan",
+    "url_drapeau": "https://flagcdn.com/sd.svg",
+    "capitale": "Khartoum",
+    "date_creation": {
+      "annee": 1956,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SDG",
+    "cle_geojson": "SDN"
+  },
+  {
+    "id": 740,
+    "compteur": 167,
+    "nom_pays": "Suriname",
+    "url_drapeau": "https://flagcdn.com/sr.svg",
+    "capitale": "Paramaribo",
+    "date_creation": {
+      "annee": 1975,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SRD",
+    "cle_geojson": "SUR"
+  },
+  {
+    "id": 748,
+    "compteur": 168,
+    "nom_pays": "Eswatini",
+    "url_drapeau": "https://flagcdn.com/sz.svg",
+    "capitale": "Mbabane",
+    "date_creation": {
+      "annee": 1968,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SZL",
+    "cle_geojson": "SWZ"
+  },
+  {
+    "id": 752,
+    "compteur": 169,
+    "nom_pays": "Suède",
+    "url_drapeau": "https://flagcdn.com/se.svg",
+    "capitale": "Stockholm",
+    "date_creation": {
+      "annee": 1523,
+      "repere": "fin de l’Union de Kalmar"
+    },
+    "monnaie": "SEK",
+    "cle_geojson": "SWE"
+  },
+  {
+    "id": 756,
+    "compteur": 170,
+    "nom_pays": "Suisse",
+    "url_drapeau": "https://flagcdn.com/ch.svg",
+    "capitale": "Berne",
+    "date_creation": {
+      "annee": 1291,
+      "repere": "pacte fédéral"
+    },
+    "monnaie": "CHF",
+    "cle_geojson": "CHE"
+  },
+  {
+    "id": 760,
+    "compteur": 171,
+    "nom_pays": "Syrie",
+    "url_drapeau": "https://flagcdn.com/sy.svg",
+    "capitale": "Damas",
+    "date_creation": {
+      "annee": 1946,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "SYP",
+    "cle_geojson": "SYR"
+  },
+  {
+    "id": 762,
+    "compteur": 172,
+    "nom_pays": "Tadjikistan",
+    "url_drapeau": "https://flagcdn.com/tj.svg",
+    "capitale": "Douchanbé",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TJS",
+    "cle_geojson": "TJK"
+  },
+  {
+    "id": 764,
+    "compteur": 173,
+    "nom_pays": "Thaïlande",
+    "url_drapeau": "https://flagcdn.com/th.svg",
+    "capitale": "Bangkok",
+    "date_creation": {
+      "annee": 1238,
+      "repere": "royaume de Sukhothaï"
+    },
+    "monnaie": "THB",
+    "cle_geojson": "THA"
+  },
+  {
+    "id": 768,
+    "compteur": 174,
+    "nom_pays": "Togo",
+    "url_drapeau": "https://flagcdn.com/tg.svg",
+    "capitale": "Lomé",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "TGO"
+  },
+  {
+    "id": 776,
+    "compteur": 175,
+    "nom_pays": "Tonga",
+    "url_drapeau": "https://flagcdn.com/to.svg",
+    "capitale": "Nuku’alofa",
+    "date_creation": {
+      "annee": 1970,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TOP",
+    "cle_geojson": "TON"
+  },
+  {
+    "id": 780,
+    "compteur": 176,
+    "nom_pays": "Trinité-et-Tobago",
+    "url_drapeau": "https://flagcdn.com/tt.svg",
+    "capitale": "Port-d’Espagne",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TTD",
+    "cle_geojson": "TTO"
+  },
+  {
+    "id": 784,
+    "compteur": 177,
+    "nom_pays": "Émirats arabes unis",
+    "url_drapeau": "https://flagcdn.com/ae.svg",
+    "capitale": "Abou Dabi",
+    "date_creation": {
+      "annee": 1971,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AED",
+    "cle_geojson": "ARE"
+  },
+  {
+    "id": 788,
+    "compteur": 178,
+    "nom_pays": "Tunisie",
+    "url_drapeau": "https://flagcdn.com/tn.svg",
+    "capitale": "Tunis",
+    "date_creation": {
+      "annee": 1956,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TND",
+    "cle_geojson": "TUN"
+  },
+  {
+    "id": 792,
+    "compteur": 179,
+    "nom_pays": "Turquie",
+    "url_drapeau": "https://flagcdn.com/tr.svg",
+    "capitale": "Ankara",
+    "date_creation": {
+      "annee": 1923,
+      "repere": "proclamation de la République"
+    },
+    "monnaie": "TRY",
+    "cle_geojson": "TUR"
+  },
+  {
+    "id": 795,
+    "compteur": 180,
+    "nom_pays": "Turkménistan",
+    "url_drapeau": "https://flagcdn.com/tm.svg",
+    "capitale": "Achgabat",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TMT",
+    "cle_geojson": "TKM"
+  },
+  {
+    "id": 798,
+    "compteur": 181,
+    "nom_pays": "Tuvalu",
+    "url_drapeau": "https://flagcdn.com/tv.svg",
+    "capitale": "Funafuti",
+    "date_creation": {
+      "annee": 1978,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "AUD",
+    "cle_geojson": "TUV"
+  },
+  {
+    "id": 800,
+    "compteur": 182,
+    "nom_pays": "Ouganda",
+    "url_drapeau": "https://flagcdn.com/ug.svg",
+    "capitale": "Kampala",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "UGX",
+    "cle_geojson": "UGA"
+  },
+  {
+    "id": 804,
+    "compteur": 183,
+    "nom_pays": "Ukraine",
+    "url_drapeau": "https://flagcdn.com/ua.svg",
+    "capitale": "Kyiv",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "UAH",
+    "cle_geojson": "UKR"
+  },
+  {
+    "id": 807,
+    "compteur": 184,
+    "nom_pays": "Macédoine du Nord",
+    "url_drapeau": "https://flagcdn.com/mk.svg",
+    "capitale": "Skopje",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "MKD",
+    "cle_geojson": "MKD"
+  },
+  {
+    "id": 818,
+    "compteur": 185,
+    "nom_pays": "Égypte",
+    "url_drapeau": "https://flagcdn.com/eg.svg",
+    "capitale": "Le Caire",
+    "date_creation": {
+      "annee": 1922,
+      "repere": "indépendance"
+    },
+    "monnaie": "EGP",
+    "cle_geojson": "EGY"
+  },
+  {
+    "id": 826,
+    "compteur": 186,
+    "nom_pays": "Royaume-Uni",
+    "url_drapeau": "https://flagcdn.com/gb.svg",
+    "capitale": "Londres",
+    "date_creation": {
+      "annee": 1707,
+      "repere": "Acte d’Union"
+    },
+    "monnaie": "GBP",
+    "cle_geojson": "GBR"
+  },
+  {
+    "id": 834,
+    "compteur": 187,
+    "nom_pays": "Tanzanie",
+    "url_drapeau": "https://flagcdn.com/tz.svg",
+    "capitale": "Dodoma",
+    "date_creation": {
+      "annee": 1964,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "TZS",
+    "cle_geojson": "TZA"
+  },
+  {
+    "id": 840,
+    "compteur": 188,
+    "nom_pays": "États-Unis",
+    "url_drapeau": "https://flagcdn.com/us.svg",
+    "capitale": "Washington",
+    "date_creation": {
+      "annee": 1776,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "USD",
+    "cle_geojson": "USA"
+  },
+  {
+    "id": 854,
+    "compteur": 189,
+    "nom_pays": "Burkina Faso",
+    "url_drapeau": "https://flagcdn.com/bf.svg",
+    "capitale": "Ouagadougou",
+    "date_creation": {
+      "annee": 1960,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "XOF",
+    "cle_geojson": "BFA"
+  },
+  {
+    "id": 858,
+    "compteur": 190,
+    "nom_pays": "Uruguay",
+    "url_drapeau": "https://flagcdn.com/uy.svg",
+    "capitale": "Montevideo",
+    "date_creation": {
+      "annee": 1825,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "UYU",
+    "cle_geojson": "URY"
+  },
+  {
+    "id": 860,
+    "compteur": 191,
+    "nom_pays": "Ouzbékistan",
+    "url_drapeau": "https://flagcdn.com/uz.svg",
+    "capitale": "Tachkent",
+    "date_creation": {
+      "annee": 1991,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "UZS",
+    "cle_geojson": "UZB"
+  },
+  {
+    "id": 862,
+    "compteur": 192,
+    "nom_pays": "Venezuela",
+    "url_drapeau": "https://flagcdn.com/ve.svg",
+    "capitale": "Caracas",
+    "date_creation": {
+      "annee": 1811,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "VES",
+    "cle_geojson": "VEN"
+  },
+  {
+    "id": 882,
+    "compteur": 193,
+    "nom_pays": "Samoa",
+    "url_drapeau": "https://flagcdn.com/ws.svg",
+    "capitale": "Apia",
+    "date_creation": {
+      "annee": 1962,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "WST",
+    "cle_geojson": "WSM"
+  },
+  {
+    "id": 887,
+    "compteur": 194,
+    "nom_pays": "Yémen",
+    "url_drapeau": "https://flagcdn.com/ye.svg",
+    "capitale": "Sanaa",
+    "date_creation": {
+      "annee": 1990,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "YER",
+    "cle_geojson": "YEM"
+  },
+  {
+    "id": 894,
+    "compteur": 195,
+    "nom_pays": "Zambie",
+    "url_drapeau": "https://flagcdn.com/zm.svg",
+    "capitale": "Lusaka",
+    "date_creation": {
+      "annee": 1964,
+      "repere": "indépendance ou État actuel"
+    },
+    "monnaie": "ZMW",
+    "cle_geojson": "ZMB"
+  }
+]
