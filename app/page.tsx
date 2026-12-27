@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <p>TEST</p>
+        <p>flag Game</p>
       </main>
     </div>
   );
