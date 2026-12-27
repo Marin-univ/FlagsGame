@@ -356,3 +356,18 @@
     line-height: 1.7;
   }
 }
+
+@media (max-width: 600px) {
+  .countryInfo dl div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .countryInfo dt,
+  .countryInfo dd {
+    margin: 0;
+    position: static;
+    width: auto;
+  }
+}
